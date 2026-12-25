@@ -1,0 +1,18 @@
+path: E:/UPM_Yolo/waferYolo_v2_/waferYolo_day2_tiling/out/exp_smoke
+train: images/train
+val: images/val
+names:
+  0: void
+  1: delam
+  2: white_bump
+waferYolo_meta:
+  schema: waferYolo_dataset_v2
+  pixel_size_um: 6.0
+  tile_size: 640
+  overlap_px: 192
+  preprocess_yaml_path: E:\UPM_Yolo\waferYolo_v2_\waferYolo_preprocess_v2.5\config\wafer_preprocess.yaml
+  preprocess_yaml_sha256: 38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6
+  l1_pixel_sha256: bc890c751b5f7fb01a1f112868cf3694c75fc908366c9ca94710b2a4b651f91a
+  l2_alert_sha256: d08306579bcf327811b3d6f45decd76559eb90b8bc0d3d218f4513367eae7d8d
+  upstream_day1_dir: E:\UPM_Yolo\waferYolo_v2_\waferYolo_day1_data\out\baseline
+  track: exp_smoke

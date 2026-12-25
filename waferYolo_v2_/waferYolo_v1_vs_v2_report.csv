@@ -1,0 +1,5 @@
+version,model,head_type,conf,total_recall,total_precision,total_f1,void_recall,delam_recall,white_bump_recall,weak_recall,cross_seam_recall,total_fp,total_fn,hard_neg_fp_boxes,fp_per_wafer,hn_fp_per_hn_wafer,pred_to_gt_ratio,avg_infer_ms
+v1_orig,yolo11n_seg,Segment,0.15,0.7541,0.7753,0.7646,0.5854,1.0,0.6562,0.2558,0.8947,40,45,8,4.444,4.0,0.9727,22.627
+v2_refactor,yolo11n_seg,Segment,0.15,0.9727,0.8725,0.9199,0.939,1.0,1.0,0.907,0.9868,26,5,2,2.889,0.5,1.1148,22.367
+v1_orig,yolo26n_seg,Segment26,0.15,0.6885,0.6597,0.6738,0.4146,1.0,0.7188,0.2326,0.7895,65,57,15,7.222,7.0,1.0437,25.587
+v2_refactor,yolo26n_seg,Segment26,0.15,0.9891,0.8873,0.9354,0.9756,1.0,1.0,1.0,0.9737,23,2,1,2.556,0.0,1.1148,25.121

@@ -1,0 +1,6146 @@
+{
+  "schema": "waferYolo_day2_manifest_v1",
+  "generated_at": "2026-12-22 22:40:24",
+  "track": "exp_smoke",
+  "config_path": "C:\\Users\\Jasonli\\AppData\\Local\\Temp\\waferYolo_smoke_cfg_zgeeucds\\waferYolo_day2_exp_smoke.yaml",
+  "upstream_day1_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day1_data\\out\\baseline",
+  "pixel_size_um": 6.0,
+  "preprocess_exe_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\build\\wafer_preprocess_cli.exe",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "tile_size": 640,
+  "overlap_px": 192,
+  "classes": {
+    "0": "void",
+    "1": "delam",
+    "2": "white_bump"
+  },
+  "dataset_yaml_relpath": "waferYolo_dataset.yaml",
+  "train_wafers": [
+    "wafer_000",
+    "wafer_001",
+    "wafer_002",
+    "wafer_003",
+    "wafer_004",
+    "wafer_006",
+    "wafer_007",
+    "wafer_008",
+    "wafer_009",
+    "wafer_013",
+    "wafer_014",
+    "wafer_015",
+    "wafer_016",
+    "wafer_017",
+    "wafer_019",
+    "wafer_020",
+    "wafer_021",
+    "wafer_022",
+    "wafer_023",
+    "wafer_024",
+    "wafer_025",
+    "wafer_026",
+    "wafer_027",
+    "wafer_029",
+    "wafer_030",
+    "wafer_031",
+    "wafer_032",
+    "wafer_035",
+    "wafer_036",
+    "wafer_037",
+    "wafer_038",
+    "wafer_039",
+    "wafer_040",
+    "wafer_041",
+    "wafer_042",
+    "wafer_044",
+    "wafer_045",
+    "wafer_046",
+    "wafer_047"
+  ],
+  "val_wafers": [
+    "wafer_005",
+    "wafer_010",
+    "wafer_011",
+    "wafer_012",
+    "wafer_018",
+    "wafer_028",
+    "wafer_033",
+    "wafer_034",
+    "wafer_043"
+  ],
+  "summary": {
+    "train_wafer_count": 39,
+    "val_wafer_count": 9,
+    "train": {
+      "tiles": 351,
+      "empty_tiles": 101,
+      "hard_neg_wafer_tiles": 90,
+      "class_counts": {
+        "void": 228,
+        "delam": 268,
+        "white_bump": 222
+      }
+    },
+    "val": {
+      "tiles": 81,
+      "empty_tiles": 20,
+      "hard_neg_wafer_tiles": 18,
+      "class_counts": {
+        "void": 54,
+        "delam": 65,
+        "white_bump": 61
+      }
+    },
+    "overlay_count": 16
+  },
+  "tiles": [
+    {
+      "tile_id": "wafer_000_r0c0_x0_y0",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_000_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_000_r0c1_x448_y0",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_000_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_000_r0c2_x640_y0",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_000_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_000_r1c0_x0_y448",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_000_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_000_r1c1_x448_y448",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_000_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_000_r1c2_x640_y448",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_000_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_000_r2c0_x0_y640",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_000_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_000_r2c1_x448_y640",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_000_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_000_r2c2_x640_y640",
+      "wafer_id": "wafer_000",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_000_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_000_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_001_r0c0_x0_y0",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_001_r0c0_x0_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_001_r0c1_x448_y0",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_001_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_001_r0c2_x640_y0",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_001_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_001_r1c0_x0_y448",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_001_r1c0_x0_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_001_r1c1_x448_y448",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_001_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_001_r1c2_x640_y448",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_001_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_001_r2c0_x0_y640",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_001_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_001_r2c1_x448_y640",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_001_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_001_r2c2_x640_y640",
+      "wafer_id": "wafer_001",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_001_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_001_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_002_r0c0_x0_y0",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_002_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_002_r0c1_x448_y0",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_002_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_002_r0c2_x640_y0",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_002_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_002_r1c0_x0_y448",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_002_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_002_r1c1_x448_y448",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_002_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_002_r1c2_x640_y448",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_002_r1c2_x640_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_002_r2c0_x0_y640",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_002_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_002_r2c1_x448_y640",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_002_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_002_r2c2_x640_y640",
+      "wafer_id": "wafer_002",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_002_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_002_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_003_r0c0_x0_y0",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_003_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r0c1_x448_y0",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_003_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r0c2_x640_y0",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_003_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r1c0_x0_y448",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_003_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r1c1_x448_y448",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_003_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r1c2_x640_y448",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_003_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r2c0_x0_y640",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_003_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r2c1_x448_y640",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_003_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_003_r2c2_x640_y640",
+      "wafer_id": "wafer_003",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_003_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_003_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_004_r0c0_x0_y0",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_004_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_004_r0c1_x448_y0",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_004_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_004_r0c2_x640_y0",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_004_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_004_r1c0_x0_y448",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_004_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_004_r1c1_x448_y448",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_004_r1c1_x448_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_004_r1c2_x640_y448",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_004_r1c2_x640_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_004_r2c0_x0_y640",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_004_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_004_r2c1_x448_y640",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_004_r2c1_x448_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_004_r2c2_x640_y640",
+      "wafer_id": "wafer_004",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_004_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_004_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_005_r0c0_x0_y0",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_005_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_005_r0c1_x448_y0",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_005_r0c1_x448_y0.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_005_r0c2_x640_y0",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_005_r0c2_x640_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_005_r1c0_x0_y448",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_005_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_005_r1c1_x448_y448",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_005_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_005_r1c2_x640_y448",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_005_r1c2_x640_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_005_r2c0_x0_y640",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_005_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_005_r2c1_x448_y640",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_005_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_005_r2c2_x640_y640",
+      "wafer_id": "wafer_005",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_005_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_005_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_006_r0c0_x0_y0",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_006_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_006_r0c1_x448_y0",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_006_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_006_r0c2_x640_y0",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_006_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_006_r1c0_x0_y448",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_006_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_006_r1c1_x448_y448",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_006_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_006_r1c2_x640_y448",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_006_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_006_r2c0_x0_y640",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_006_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_006_r2c1_x448_y640",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_006_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_006_r2c2_x640_y640",
+      "wafer_id": "wafer_006",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_006_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_006_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_007_r0c0_x0_y0",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_007_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r0c1_x448_y0",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_007_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r0c2_x640_y0",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_007_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r1c0_x0_y448",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_007_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r1c1_x448_y448",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_007_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r1c2_x640_y448",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_007_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r2c0_x0_y640",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_007_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r2c1_x448_y640",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_007_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_007_r2c2_x640_y640",
+      "wafer_id": "wafer_007",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_007_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_007_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_008_r0c0_x0_y0",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_008_r0c0_x0_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_008_r0c1_x448_y0",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_008_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_008_r0c2_x640_y0",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_008_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_008_r1c0_x0_y448",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_008_r1c0_x0_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_008_r1c1_x448_y448",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_008_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_008_r1c2_x640_y448",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_008_r1c2_x640_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_008_r2c0_x0_y640",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_008_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_008_r2c1_x448_y640",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_008_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_008_r2c2_x640_y640",
+      "wafer_id": "wafer_008",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_008_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_008_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_009_r0c0_x0_y0",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_009_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_009_r0c1_x448_y0",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_009_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_009_r0c2_x640_y0",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_009_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_009_r1c0_x0_y448",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_009_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_009_r1c1_x448_y448",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_009_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_009_r1c2_x640_y448",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_009_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_009_r2c0_x0_y640",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_009_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_009_r2c1_x448_y640",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_009_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_009_r2c2_x640_y640",
+      "wafer_id": "wafer_009",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_009_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_009_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_010_r0c0_x0_y0",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_010_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_010_r0c1_x448_y0",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_010_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_010_r0c2_x640_y0",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_010_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_010_r1c0_x0_y448",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_010_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_010_r1c1_x448_y448",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_010_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_010_r1c2_x640_y448",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_010_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_010_r2c0_x0_y640",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_010_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_010_r2c1_x448_y640",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_010_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_010_r2c2_x640_y640",
+      "wafer_id": "wafer_010",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_010_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_010_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_011_r0c0_x0_y0",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_011_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r0c1_x448_y0",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_011_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r0c2_x640_y0",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_011_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r1c0_x0_y448",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_011_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r1c1_x448_y448",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_011_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r1c2_x640_y448",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_011_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r2c0_x0_y640",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_011_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r2c1_x448_y640",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_011_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_011_r2c2_x640_y640",
+      "wafer_id": "wafer_011",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_011_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_011_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_012_r0c0_x0_y0",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_012_r0c0_x0_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_012_r0c1_x448_y0",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_012_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_012_r0c2_x640_y0",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_012_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_012_r1c0_x0_y448",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_012_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_012_r1c1_x448_y448",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_012_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_012_r1c2_x640_y448",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_012_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_012_r2c0_x0_y640",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_012_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_012_r2c1_x448_y640",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_012_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_012_r2c2_x640_y640",
+      "wafer_id": "wafer_012",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_012_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_012_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_013_r0c0_x0_y0",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_013_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_013_r0c1_x448_y0",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_013_r0c1_x448_y0.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_013_r0c2_x640_y0",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_013_r0c2_x640_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_013_r1c0_x0_y448",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_013_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_013_r1c1_x448_y448",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_013_r1c1_x448_y448.txt",
+      "num_defects": 7
+    },
+    {
+      "tile_id": "wafer_013_r1c2_x640_y448",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_013_r1c2_x640_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_013_r2c0_x0_y640",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_013_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_013_r2c1_x448_y640",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_013_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_013_r2c2_x640_y640",
+      "wafer_id": "wafer_013",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_013_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_013_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_014_r0c0_x0_y0",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_014_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_014_r0c1_x448_y0",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_014_r0c1_x448_y0.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_014_r0c2_x640_y0",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_014_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_014_r1c0_x0_y448",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_014_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_014_r1c1_x448_y448",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_014_r1c1_x448_y448.txt",
+      "num_defects": 7
+    },
+    {
+      "tile_id": "wafer_014_r1c2_x640_y448",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_014_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_014_r2c0_x0_y640",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_014_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_014_r2c1_x448_y640",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_014_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_014_r2c2_x640_y640",
+      "wafer_id": "wafer_014",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_014_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_014_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_015_r0c0_x0_y0",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_015_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r0c1_x448_y0",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_015_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r0c2_x640_y0",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_015_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r1c0_x0_y448",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_015_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r1c1_x448_y448",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_015_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r1c2_x640_y448",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_015_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r2c0_x0_y640",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_015_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r2c1_x448_y640",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_015_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_015_r2c2_x640_y640",
+      "wafer_id": "wafer_015",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_015_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_015_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_016_r0c0_x0_y0",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_016_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_016_r0c1_x448_y0",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_016_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_016_r0c2_x640_y0",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_016_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_016_r1c0_x0_y448",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_016_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_016_r1c1_x448_y448",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_016_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_016_r1c2_x640_y448",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_016_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_016_r2c0_x0_y640",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_016_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_016_r2c1_x448_y640",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_016_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_016_r2c2_x640_y640",
+      "wafer_id": "wafer_016",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_016_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_016_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_017_r0c0_x0_y0",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_017_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_017_r0c1_x448_y0",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_017_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_017_r0c2_x640_y0",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_017_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_017_r1c0_x0_y448",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_017_r1c0_x0_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_017_r1c1_x448_y448",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_017_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_017_r1c2_x640_y448",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_017_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_017_r2c0_x0_y640",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_017_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_017_r2c1_x448_y640",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_017_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_017_r2c2_x640_y640",
+      "wafer_id": "wafer_017",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_017_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_017_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_018_r0c0_x0_y0",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_018_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_018_r0c1_x448_y0",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_018_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_018_r0c2_x640_y0",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_018_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_018_r1c0_x0_y448",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_018_r1c0_x0_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_018_r1c1_x448_y448",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_018_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_018_r1c2_x640_y448",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_018_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_018_r2c0_x0_y640",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_018_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_018_r2c1_x448_y640",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_018_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_018_r2c2_x640_y640",
+      "wafer_id": "wafer_018",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_018_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_018_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_019_r0c0_x0_y0",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_019_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r0c1_x448_y0",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_019_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r0c2_x640_y0",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_019_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r1c0_x0_y448",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_019_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r1c1_x448_y448",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_019_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r1c2_x640_y448",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_019_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r2c0_x0_y640",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_019_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r2c1_x448_y640",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_019_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_019_r2c2_x640_y640",
+      "wafer_id": "wafer_019",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_019_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_019_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_020_r0c0_x0_y0",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_020_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_020_r0c1_x448_y0",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_020_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_020_r0c2_x640_y0",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_020_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_020_r1c0_x0_y448",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_020_r1c0_x0_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_020_r1c1_x448_y448",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_020_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_020_r1c2_x640_y448",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_020_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_020_r2c0_x0_y640",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_020_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_020_r2c1_x448_y640",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_020_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_020_r2c2_x640_y640",
+      "wafer_id": "wafer_020",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_020_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_020_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_021_r0c0_x0_y0",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_021_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_021_r0c1_x448_y0",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_021_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_021_r0c2_x640_y0",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_021_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_021_r1c0_x0_y448",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_021_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_021_r1c1_x448_y448",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_021_r1c1_x448_y448.txt",
+      "num_defects": 7
+    },
+    {
+      "tile_id": "wafer_021_r1c2_x640_y448",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_021_r1c2_x640_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_021_r2c0_x0_y640",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_021_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_021_r2c1_x448_y640",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_021_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_021_r2c2_x640_y640",
+      "wafer_id": "wafer_021",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_021_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_021_r2c2_x640_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_022_r0c0_x0_y0",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_022_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_022_r0c1_x448_y0",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_022_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_022_r0c2_x640_y0",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_022_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_022_r1c0_x0_y448",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_022_r1c0_x0_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_022_r1c1_x448_y448",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_022_r1c1_x448_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_022_r1c2_x640_y448",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_022_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_022_r2c0_x0_y640",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_022_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_022_r2c1_x448_y640",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_022_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_022_r2c2_x640_y640",
+      "wafer_id": "wafer_022",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_022_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_022_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_023_r0c0_x0_y0",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_023_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r0c1_x448_y0",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_023_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r0c2_x640_y0",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_023_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r1c0_x0_y448",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_023_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r1c1_x448_y448",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_023_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r1c2_x640_y448",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_023_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r2c0_x0_y640",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_023_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r2c1_x448_y640",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_023_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_023_r2c2_x640_y640",
+      "wafer_id": "wafer_023",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_023_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_023_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_024_r0c0_x0_y0",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_024_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_024_r0c1_x448_y0",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_024_r0c1_x448_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_024_r0c2_x640_y0",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_024_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_024_r1c0_x0_y448",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_024_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_024_r1c1_x448_y448",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_024_r1c1_x448_y448.txt",
+      "num_defects": 7
+    },
+    {
+      "tile_id": "wafer_024_r1c2_x640_y448",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_024_r1c2_x640_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_024_r2c0_x0_y640",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_024_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_024_r2c1_x448_y640",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_024_r2c1_x448_y640.txt",
+      "num_defects": 7
+    },
+    {
+      "tile_id": "wafer_024_r2c2_x640_y640",
+      "wafer_id": "wafer_024",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_024_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_024_r2c2_x640_y640.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_025_r0c0_x0_y0",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_025_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_025_r0c1_x448_y0",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_025_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_025_r0c2_x640_y0",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_025_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_025_r1c0_x0_y448",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_025_r1c0_x0_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_025_r1c1_x448_y448",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_025_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_025_r1c2_x640_y448",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_025_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_025_r2c0_x0_y640",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_025_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_025_r2c1_x448_y640",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_025_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_025_r2c2_x640_y640",
+      "wafer_id": "wafer_025",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_025_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_025_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_026_r0c0_x0_y0",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_026_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_026_r0c1_x448_y0",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_026_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_026_r0c2_x640_y0",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_026_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_026_r1c0_x0_y448",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_026_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_026_r1c1_x448_y448",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_026_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_026_r1c2_x640_y448",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_026_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_026_r2c0_x0_y640",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_026_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_026_r2c1_x448_y640",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_026_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_026_r2c2_x640_y640",
+      "wafer_id": "wafer_026",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_026_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_026_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_027_r0c0_x0_y0",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_027_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r0c1_x448_y0",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_027_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r0c2_x640_y0",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_027_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r1c0_x0_y448",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_027_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r1c1_x448_y448",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_027_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r1c2_x640_y448",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_027_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r2c0_x0_y640",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_027_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r2c1_x448_y640",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_027_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_027_r2c2_x640_y640",
+      "wafer_id": "wafer_027",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_027_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_027_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_028_r0c0_x0_y0",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_028_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_028_r0c1_x448_y0",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_028_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_028_r0c2_x640_y0",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_028_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_028_r1c0_x0_y448",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_028_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_028_r1c1_x448_y448",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_028_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_028_r1c2_x640_y448",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_028_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_028_r2c0_x0_y640",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_028_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_028_r2c1_x448_y640",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_028_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_028_r2c2_x640_y640",
+      "wafer_id": "wafer_028",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_028_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_028_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_029_r0c0_x0_y0",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_029_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_029_r0c1_x448_y0",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_029_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_029_r0c2_x640_y0",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_029_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_029_r1c0_x0_y448",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_029_r1c0_x0_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_029_r1c1_x448_y448",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_029_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_029_r1c2_x640_y448",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_029_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_029_r2c0_x0_y640",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_029_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_029_r2c1_x448_y640",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_029_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_029_r2c2_x640_y640",
+      "wafer_id": "wafer_029",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_029_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_029_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_030_r0c0_x0_y0",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_030_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_030_r0c1_x448_y0",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_030_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_030_r0c2_x640_y0",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_030_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_030_r1c0_x0_y448",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_030_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_030_r1c1_x448_y448",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_030_r1c1_x448_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_030_r1c2_x640_y448",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_030_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_030_r2c0_x0_y640",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_030_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_030_r2c1_x448_y640",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_030_r2c1_x448_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_030_r2c2_x640_y640",
+      "wafer_id": "wafer_030",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_030_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_030_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_031_r0c0_x0_y0",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_031_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r0c1_x448_y0",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_031_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r0c2_x640_y0",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_031_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r1c0_x0_y448",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_031_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r1c1_x448_y448",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_031_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r1c2_x640_y448",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_031_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r2c0_x0_y640",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_031_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r2c1_x448_y640",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_031_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_031_r2c2_x640_y640",
+      "wafer_id": "wafer_031",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_031_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_031_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_032_r0c0_x0_y0",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_032_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_032_r0c1_x448_y0",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_032_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_032_r0c2_x640_y0",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_032_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_032_r1c0_x0_y448",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_032_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_032_r1c1_x448_y448",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_032_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_032_r1c2_x640_y448",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_032_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_032_r2c0_x0_y640",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_032_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_032_r2c1_x448_y640",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_032_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_032_r2c2_x640_y640",
+      "wafer_id": "wafer_032",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_032_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_032_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_033_r0c0_x0_y0",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_033_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_033_r0c1_x448_y0",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_033_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_033_r0c2_x640_y0",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_033_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_033_r1c0_x0_y448",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_033_r1c0_x0_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_033_r1c1_x448_y448",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_033_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_033_r1c2_x640_y448",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_033_r1c2_x640_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_033_r2c0_x0_y640",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_033_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_033_r2c1_x448_y640",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_033_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_033_r2c2_x640_y640",
+      "wafer_id": "wafer_033",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_033_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_033_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_034_r0c0_x0_y0",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_034_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_034_r0c1_x448_y0",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_034_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_034_r0c2_x640_y0",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_034_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_034_r1c0_x0_y448",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_034_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_034_r1c1_x448_y448",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_034_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_034_r1c2_x640_y448",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_034_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_034_r2c0_x0_y640",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_034_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_034_r2c1_x448_y640",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_034_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_034_r2c2_x640_y640",
+      "wafer_id": "wafer_034",
+      "split": "val",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_034_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_034_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_035_r0c0_x0_y0",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_035_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r0c1_x448_y0",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_035_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r0c2_x640_y0",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_035_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r1c0_x0_y448",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_035_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r1c1_x448_y448",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_035_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r1c2_x640_y448",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_035_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r2c0_x0_y640",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_035_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r2c1_x448_y640",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_035_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_035_r2c2_x640_y640",
+      "wafer_id": "wafer_035",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_035_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_035_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_036_r0c0_x0_y0",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_036_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_036_r0c1_x448_y0",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_036_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_036_r0c2_x640_y0",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_036_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_036_r1c0_x0_y448",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_036_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_036_r1c1_x448_y448",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_036_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_036_r1c2_x640_y448",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_036_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_036_r2c0_x0_y640",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_036_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_036_r2c1_x448_y640",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_036_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_036_r2c2_x640_y640",
+      "wafer_id": "wafer_036",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_036_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_036_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_037_r0c0_x0_y0",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_037_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_037_r0c1_x448_y0",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_037_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_037_r0c2_x640_y0",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_037_r0c2_x640_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_037_r1c0_x0_y448",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_037_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_037_r1c1_x448_y448",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_037_r1c1_x448_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_037_r1c2_x640_y448",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_037_r1c2_x640_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_037_r2c0_x0_y640",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_037_r2c0_x0_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_037_r2c1_x448_y640",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_037_r2c1_x448_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_037_r2c2_x640_y640",
+      "wafer_id": "wafer_037",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_037_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_037_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_038_r0c0_x0_y0",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_038_r0c0_x0_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_038_r0c1_x448_y0",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_038_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_038_r0c2_x640_y0",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_038_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_038_r1c0_x0_y448",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_038_r1c0_x0_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_038_r1c1_x448_y448",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_038_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_038_r1c2_x640_y448",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_038_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_038_r2c0_x0_y640",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_038_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_038_r2c1_x448_y640",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_038_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_038_r2c2_x640_y640",
+      "wafer_id": "wafer_038",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_038_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_038_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_039_r0c0_x0_y0",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_039_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r0c1_x448_y0",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_039_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r0c2_x640_y0",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_039_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r1c0_x0_y448",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_039_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r1c1_x448_y448",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_039_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r1c2_x640_y448",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_039_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r2c0_x0_y640",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_039_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r2c1_x448_y640",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_039_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_039_r2c2_x640_y640",
+      "wafer_id": "wafer_039",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_039_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_039_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_040_r0c0_x0_y0",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_040_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_040_r0c1_x448_y0",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_040_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_040_r0c2_x640_y0",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_040_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_040_r1c0_x0_y448",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_040_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_040_r1c1_x448_y448",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_040_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_040_r1c2_x640_y448",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_040_r1c2_x640_y448.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_040_r2c0_x0_y640",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_040_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_040_r2c1_x448_y640",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_040_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_040_r2c2_x640_y640",
+      "wafer_id": "wafer_040",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_040_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_040_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_041_r0c0_x0_y0",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_041_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_041_r0c1_x448_y0",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_041_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_041_r0c2_x640_y0",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_041_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_041_r1c0_x0_y448",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_041_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_041_r1c1_x448_y448",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_041_r1c1_x448_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_041_r1c2_x640_y448",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_041_r1c2_x640_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_041_r2c0_x0_y640",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_041_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_041_r2c1_x448_y640",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_041_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_041_r2c2_x640_y640",
+      "wafer_id": "wafer_041",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_041_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_041_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_042_r0c0_x0_y0",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_042_r0c0_x0_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_042_r0c1_x448_y0",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_042_r0c1_x448_y0.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_042_r0c2_x640_y0",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_042_r0c2_x640_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_042_r1c0_x0_y448",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_042_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_042_r1c1_x448_y448",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_042_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_042_r1c2_x640_y448",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_042_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_042_r2c0_x0_y640",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_042_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_042_r2c1_x448_y640",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_042_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_042_r2c2_x640_y640",
+      "wafer_id": "wafer_042",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_042_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_042_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_043_r0c0_x0_y0",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r0c0_x0_y0.png",
+      "label_relpath": "labels/val/wafer_043_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r0c1_x448_y0",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r0c1_x448_y0.png",
+      "label_relpath": "labels/val/wafer_043_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r0c2_x640_y0",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r0c2_x640_y0.png",
+      "label_relpath": "labels/val/wafer_043_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r1c0_x0_y448",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r1c0_x0_y448.png",
+      "label_relpath": "labels/val/wafer_043_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r1c1_x448_y448",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r1c1_x448_y448.png",
+      "label_relpath": "labels/val/wafer_043_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r1c2_x640_y448",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r1c2_x640_y448.png",
+      "label_relpath": "labels/val/wafer_043_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r2c0_x0_y640",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r2c0_x0_y640.png",
+      "label_relpath": "labels/val/wafer_043_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r2c1_x448_y640",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r2c1_x448_y640.png",
+      "label_relpath": "labels/val/wafer_043_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_043_r2c2_x640_y640",
+      "wafer_id": "wafer_043",
+      "split": "val",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/val/wafer_043_r2c2_x640_y640.png",
+      "label_relpath": "labels/val/wafer_043_r2c2_x640_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_044_r0c0_x0_y0",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_044_r0c0_x0_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_044_r0c1_x448_y0",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_044_r0c1_x448_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_044_r0c2_x640_y0",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_044_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_044_r1c0_x0_y448",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_044_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_044_r1c1_x448_y448",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_044_r1c1_x448_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_044_r1c2_x640_y448",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_044_r1c2_x640_y448.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_044_r2c0_x0_y640",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_044_r2c0_x0_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_044_r2c1_x448_y640",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_044_r2c1_x448_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_044_r2c2_x640_y640",
+      "wafer_id": "wafer_044",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_044_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_044_r2c2_x640_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_045_r0c0_x0_y0",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_045_r0c0_x0_y0.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_045_r0c1_x448_y0",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_045_r0c1_x448_y0.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_045_r0c2_x640_y0",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_045_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_045_r1c0_x0_y448",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_045_r1c0_x0_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_045_r1c1_x448_y448",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_045_r1c1_x448_y448.txt",
+      "num_defects": 6
+    },
+    {
+      "tile_id": "wafer_045_r1c2_x640_y448",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_045_r1c2_x640_y448.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_045_r2c0_x0_y640",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_045_r2c0_x0_y640.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_045_r2c1_x448_y640",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_045_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_045_r2c2_x640_y640",
+      "wafer_id": "wafer_045",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_045_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_045_r2c2_x640_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_046_r0c0_x0_y0",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_046_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_046_r0c1_x448_y0",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_046_r0c1_x448_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_046_r0c2_x640_y0",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_046_r0c2_x640_y0.txt",
+      "num_defects": 1
+    },
+    {
+      "tile_id": "wafer_046_r1c0_x0_y448",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_046_r1c0_x0_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_046_r1c1_x448_y448",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_046_r1c1_x448_y448.txt",
+      "num_defects": 5
+    },
+    {
+      "tile_id": "wafer_046_r1c2_x640_y448",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_046_r1c2_x640_y448.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_046_r2c0_x0_y640",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_046_r2c0_x0_y640.txt",
+      "num_defects": 3
+    },
+    {
+      "tile_id": "wafer_046_r2c1_x448_y640",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_046_r2c1_x448_y640.txt",
+      "num_defects": 4
+    },
+    {
+      "tile_id": "wafer_046_r2c2_x640_y640",
+      "wafer_id": "wafer_046",
+      "split": "train",
+      "is_hard_negative_wafer": false,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_046_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_046_r2c2_x640_y640.txt",
+      "num_defects": 2
+    },
+    {
+      "tile_id": "wafer_047_r0c0_x0_y0",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r0c0_x0_y0.png",
+      "label_relpath": "labels/train/wafer_047_r0c0_x0_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r0c1_x448_y0",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r0c1_x448_y0.png",
+      "label_relpath": "labels/train/wafer_047_r0c1_x448_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r0c2_x640_y0",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        0
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r0c2_x640_y0.png",
+      "label_relpath": "labels/train/wafer_047_r0c2_x640_y0.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r1c0_x0_y448",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r1c0_x0_y448.png",
+      "label_relpath": "labels/train/wafer_047_r1c0_x0_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r1c1_x448_y448",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r1c1_x448_y448.png",
+      "label_relpath": "labels/train/wafer_047_r1c1_x448_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r1c2_x640_y448",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        448
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r1c2_x640_y448.png",
+      "label_relpath": "labels/train/wafer_047_r1c2_x640_y448.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r2c0_x0_y640",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        0,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r2c0_x0_y640.png",
+      "label_relpath": "labels/train/wafer_047_r2c0_x0_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r2c1_x448_y640",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        448,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r2c1_x448_y640.png",
+      "label_relpath": "labels/train/wafer_047_r2c1_x448_y640.txt",
+      "num_defects": 0
+    },
+    {
+      "tile_id": "wafer_047_r2c2_x640_y640",
+      "wafer_id": "wafer_047",
+      "split": "train",
+      "is_hard_negative_wafer": true,
+      "origin_xy": [
+        640,
+        640
+      ],
+      "tile_size": 640,
+      "image_relpath": "images/train/wafer_047_r2c2_x640_y640.png",
+      "label_relpath": "labels/train/wafer_047_r2c2_x640_y640.txt",
+      "num_defects": 0
+    }
+  ]
+}

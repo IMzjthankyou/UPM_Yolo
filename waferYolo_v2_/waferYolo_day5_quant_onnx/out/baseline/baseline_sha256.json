@@ -1,0 +1,33 @@
+{
+  "schema": "waferYolo_baseline_sha256_v1",
+  "generated_at": "2026-12-22 23:38:21",
+  "baseline_dir": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day5_quant_onnx\\out\\baseline",
+  "file_count": 25,
+  "files": {
+    "manifest.json": "dfd73712df5ee0ca314ecbef3112908dc372bef5fe98a76427c675b6d4895d24",
+    "wafer_overlays/yolo11n_seg/wafer_005_stitched_quant.png": "09741fee10019fde03296e7d24f4420d4be83da31abee4e6890fc484678c4106",
+    "wafer_overlays/yolo11n_seg/wafer_010_stitched_quant.png": "447303963d6809691671c1dacf9b3308f458743c10a5415ca09cdcccc4a86596",
+    "wafer_overlays/yolo11n_seg/wafer_011_stitched_quant.png": "1d48895c18af5edd72f63d367669bf0f06634c97d3720863660959b71273e1a4",
+    "wafer_overlays/yolo11n_seg/wafer_012_stitched_quant.png": "9c3593d4f956d260565c6a6e076d9b883542079a525739b071e07872d9543c17",
+    "wafer_overlays/yolo11n_seg/wafer_018_stitched_quant.png": "65ef9112974d7d608414d62bbb93db15af4088689189af41c2b483e1ec1a621e",
+    "wafer_overlays/yolo11n_seg/wafer_028_stitched_quant.png": "896c7dde2e36f7f5f762a6fee79851c47a57347f9c292174b9d57e2b957581d9",
+    "wafer_overlays/yolo11n_seg/wafer_033_stitched_quant.png": "41371985304146b1ab5b7a58769d0b79499df82c38914612d69ee3f9ee5d0ba9",
+    "wafer_overlays/yolo11n_seg/wafer_034_stitched_quant.png": "7eff30880ba9b72080f08dcfeba1d44246395c3835698b218e05d734ccaeecfa",
+    "wafer_overlays/yolo11n_seg/wafer_043_stitched_quant.png": "6b2cb6868670d9516e0a27346bc68a8c6c8ebd1b267a72f5b0ef7d8fd26b3cd7",
+    "wafer_overlays/yolo26n_seg/wafer_005_stitched_quant.png": "f7324cdf4c494cd9a17eaa4e8bc90d3cd0760a96b47d3f69d6b410d825f9adf9",
+    "wafer_overlays/yolo26n_seg/wafer_010_stitched_quant.png": "f2a271ef4ce5d5de268a2a66118d46e1d9be66de370f7352e5f4b84a5293d2de",
+    "wafer_overlays/yolo26n_seg/wafer_011_stitched_quant.png": "7f71ee28153f67b30252aec9e3d7dd1a5bc2ca6f5a67720bb913c028a0e57c85",
+    "wafer_overlays/yolo26n_seg/wafer_012_stitched_quant.png": "5537b870abf6669a953cd40ed6cea35f4cac3e742799460ea889ef238088ef2b",
+    "wafer_overlays/yolo26n_seg/wafer_018_stitched_quant.png": "6783c14b0fb785bc88c8f73236e24565b29bee4666799ab52be0ec3b10072a72",
+    "wafer_overlays/yolo26n_seg/wafer_028_stitched_quant.png": "628145b947e9d71b320692edfce8e0b5c1a1160092a0c888f304c394a83b1e6b",
+    "wafer_overlays/yolo26n_seg/wafer_033_stitched_quant.png": "afbf31998182e4c9e905c3c05489d8f2a871a1c3d297ce261d0b8c7598bf1c5f",
+    "wafer_overlays/yolo26n_seg/wafer_034_stitched_quant.png": "97687705c659df303374f864ba4354f4f64d172b9f07a3a80e922eedde5dda31",
+    "wafer_overlays/yolo26n_seg/wafer_043_stitched_quant.png": "255a90bff600156f938e555981f494bb5cc64c1027773d37dad2339b2c5945df",
+    "waferYolo_model_meta.json": "b7558fbeb61df9ca51b70679a4efbd590b004fd8dd8159784ab587be32fd2fb7",
+    "waferYolo_onnx_vs_pt.json": "09a21282a4426a418b74e50527be4c77fe34b4771fe64ea1473ef9e99ef5d83b",
+    "waferYolo_quant_report.csv": "a1de3e008f5e90fb5148b73077c941faf55509c66872e87b1c2bcf9c69e2405d",
+    "waferYolo_wafer_level_report.csv": "bf9ee342ae66f8866d71e7c132c30e6ead7315563b65ca4a7d0e8f7b7ba077ef",
+    "yolo11n_seg/best.onnx": "fff762610d7dcc547b708059141e236d5085f9f749d483ba96eb25798cb526d1",
+    "yolo26n_seg/best.onnx": "96ecc597848c875221b9f9e992952f4dd35a65934ecae51cc1b7a7cdc2cc7922"
+  }
+}

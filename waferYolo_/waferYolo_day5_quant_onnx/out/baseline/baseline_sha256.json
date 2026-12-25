@@ -1,0 +1,14 @@
+{
+  "schema": "waferYolo_baseline_sha256_v1",
+  "generated_at": "2026-12-22 22:39:37",
+  "baseline_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day5_quant_onnx\\out\\baseline",
+  "file_count": 6,
+  "files": {
+    "manifest.json": "1ebbe9e355a096394b3e4dd4c8faaa11a8c6bcd277196fc37e35f718ee14d8fa",
+    "waferYolo_model_meta.json": "06bca4b3556f2eb46b76621435f8c70f8b0f2ed932e0185d829db196692ca3da",
+    "waferYolo_onnx_vs_pt.json": "7fb6faa0f5e0997c0fea94f1ee62b96ada24e42ca3a4e3879760fa420e1112bb",
+    "waferYolo_quant_report.csv": "345ce02292e7a083920c321c4b7effc259a1dbecd431bb7045503f49915cc5aa",
+    "yolo11n_seg/best.onnx": "2c19233a486065ca1273042e6f7fcf3df431f44bb86bcc3cf3bee35a35945207",
+    "yolo26n_seg/best.onnx": "d81611c2d0d50106f91939704b7ad58add78189920dfbd6d1dc2e9130a914723"
+  }
+}

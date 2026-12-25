@@ -1,0 +1,17 @@
+# Day 5 配置：物理面积定量 + 双 ONNX 导出（常规 NMS / 免 NMS 分开解析）+ YAML 指纹熔断
+schema_version: waferYolo_day5_v1
+
+# 默认上游目录（支持命令行 --upstream-day3 / --upstream-day4 切换）
+upstream_day3_dir: waferYolo_day3_train/out/baseline
+upstream_day4_dir: waferYolo_day4_eval/out/baseline
+
+# 物理标尺与推理配置（优先与上游 manifest 校验一致）
+pixel_size_um: 6.0
+imgsz: 640
+conf: 0.15
+iou_nms: 0.70
+opset: 17
+
+# 验收误差门限
+max_total_area_err_pct: 5.0
+verify_live_tiles: 12

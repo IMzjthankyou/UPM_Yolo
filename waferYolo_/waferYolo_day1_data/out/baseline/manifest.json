@@ -1,0 +1,3710 @@
+{
+  "schema": "waferYolo_day1_manifest_v1",
+  "generated_at": "2026-12-22 22:08:25",
+  "track": "baseline",
+  "config_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day1_data\\waferYolo_day1_config.yaml",
+  "pixel_size_um": 6.0,
+  "image_size": 1280,
+  "classes": {
+    "0": "void",
+    "1": "delam",
+    "2": "white_bump"
+  },
+  "preprocess_exe_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\build\\wafer_preprocess_cli.exe",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "summary": {
+    "total_images": 48,
+    "positive_images": 36,
+    "hard_negative_images": 12,
+    "hard_negative_ratio": 0.25,
+    "class_instance_counts": {
+      "void": 84,
+      "delam": 90,
+      "white_bump": 91
+    },
+    "class_instance_counts_by_id": {
+      "0": 84,
+      "1": 90,
+      "2": 91
+    },
+    "total_defects": 265,
+    "avg_cpp_elapsed_ms": 110.85
+  },
+  "images": [
+    {
+      "wafer_id": "wafer_000",
+      "image_relpath": "images/wafer_000.png",
+      "label_relpath": "labels/wafer_000.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            131
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1149,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            131,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1149,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            946,
+            411,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            842,
+            1035,
+            931
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 135.586
+      },
+      "image_sha256": "eb8bf58b5322f407efdd3c376dfca44183b332cfe8d1037e902f74f5ba02336b"
+    },
+    {
+      "wafer_id": "wafer_001",
+      "image_relpath": "images/wafer_001.png",
+      "label_relpath": "labels/wafer_001.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            130
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1150,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            130,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1150,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            842,
+            515,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            738,
+            515,
+            827
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 104.666
+      },
+      "image_sha256": "43487a499aa6a458d5944d234c45e365dc2055e4ac788692cb6f87226412b19b"
+    },
+    {
+      "wafer_id": "wafer_002",
+      "image_relpath": "images/wafer_002.png",
+      "label_relpath": "labels/wafer_002.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            322,
+            827,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            426,
+            411,
+            515
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 105.473
+      },
+      "image_sha256": "fb760375aea2e8ad78b7a1de09deff8a6c891053ca35cd42064b41cd49156cf3"
+    },
+    {
+      "wafer_id": "wafer_003",
+      "image_relpath": "images/wafer_003.png",
+      "label_relpath": "labels/wafer_003.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            136
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1144,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            136,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1144,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            426,
+            1035,
+            515
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            634,
+            307,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            634,
+            931,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            738,
+            723,
+            827
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0003,
+        "elapsed_ms": 108.199
+      },
+      "image_sha256": "17d505a839e3ffbcf469e6db6bec53471140bda865d8c2d6c431f7a82b54e493"
+    },
+    {
+      "wafer_id": "wafer_004",
+      "image_relpath": "images/wafer_004.png",
+      "label_relpath": "labels/wafer_004.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            146
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1134,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            146,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1134,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            218,
+            515,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            738,
+            1035,
+            827
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0005,
+        "elapsed_ms": 125.345
+      },
+      "image_sha256": "300e3afeed73c45bfdbc35937cb40a58afc82dfce4cf038236eb6852e1394c7f"
+    },
+    {
+      "wafer_id": "wafer_005",
+      "image_relpath": "images/wafer_005.png",
+      "label_relpath": "labels/wafer_005.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            738,
+            931,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            946,
+            931,
+            1035
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0007,
+        "elapsed_ms": 103.439
+      },
+      "image_sha256": "f125306621e818171c0fdd46b60828fcb69ad4f147e5da2fa5bca7f7924cb867"
+    },
+    {
+      "wafer_id": "wafer_006",
+      "image_relpath": "images/wafer_006.png",
+      "label_relpath": "labels/wafer_006.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            148
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1132,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            148,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1132,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            426,
+            307,
+            515
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            530,
+            411,
+            619
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0006,
+        "elapsed_ms": 113.185
+      },
+      "image_sha256": "49a74c2237a83be4b55308dc4781394070b03fb3b076fcf602d47be819d02d44"
+    },
+    {
+      "wafer_id": "wafer_007",
+      "image_relpath": "images/wafer_007.png",
+      "label_relpath": "labels/wafer_007.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            146
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1134,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            146,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1134,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            322,
+            723,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            946,
+            723,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            738,
+            619,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            738,
+            307,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            634,
+            307,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            946,
+            411,
+            1035
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0005,
+        "elapsed_ms": 110.1
+      },
+      "image_sha256": "e6d8a7f1d1df880979333e12bc6949230264f9ab1eebd22bc5f47d2e6f46f08e"
+    },
+    {
+      "wafer_id": "wafer_008",
+      "image_relpath": "images/wafer_008.png",
+      "label_relpath": "labels/wafer_008.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            140
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1140,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            140,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1140,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            426,
+            1035,
+            515
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 109.54
+      },
+      "image_sha256": "a46896acc7fb19916c657d9813ca8275430dc75793a6d09b507607ffdf6f3f74"
+    },
+    {
+      "wafer_id": "wafer_009",
+      "image_relpath": "images/wafer_009.png",
+      "label_relpath": "labels/wafer_009.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            145
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1135,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            145,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1135,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            738,
+            307,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            218,
+            515,
+            307
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0006,
+        "elapsed_ms": 110.224
+      },
+      "image_sha256": "8812f0952a0587dd1ce992375fd6fa5ba64ea2563b2b57d50673100e5cd3c760"
+    },
+    {
+      "wafer_id": "wafer_010",
+      "image_relpath": "images/wafer_010.png",
+      "label_relpath": "labels/wafer_010.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            426,
+            723,
+            515
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            426,
+            619,
+            515
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0008,
+        "elapsed_ms": 131.243
+      },
+      "image_sha256": "3d51e40cd3f94dbef3ed0200b0760aebfc0e2c5f16904e5d9809de1a002a0edc"
+    },
+    {
+      "wafer_id": "wafer_011",
+      "image_relpath": "images/wafer_011.png",
+      "label_relpath": "labels/wafer_011.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            144
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1136,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            144,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1136,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            738,
+            827,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            218,
+            619,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            634,
+            931,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            738,
+            931,
+            827
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 112.374
+      },
+      "image_sha256": "5b41f4538a0a210fe7147c867de7bd81441191694462007dccce1250bb8ed3ef"
+    },
+    {
+      "wafer_id": "wafer_012",
+      "image_relpath": "images/wafer_012.png",
+      "label_relpath": "labels/wafer_012.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            144
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1136,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            144,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1136,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            426,
+            411,
+            515
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0002,
+        "elapsed_ms": 128.553
+      },
+      "image_sha256": "df926cc40cfc1e338524e214cf84a3d06e79acdeddb2029e4fd215c7c4304eed"
+    },
+    {
+      "wafer_id": "wafer_013",
+      "image_relpath": "images/wafer_013.png",
+      "label_relpath": "labels/wafer_013.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            322,
+            827,
+            411
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0006,
+        "elapsed_ms": 102.263
+      },
+      "image_sha256": "c793fcc80d985f4231132a25459ce51ba84b86dad75c8f2424cef001ffee8a30"
+    },
+    {
+      "wafer_id": "wafer_014",
+      "image_relpath": "images/wafer_014.png",
+      "label_relpath": "labels/wafer_014.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            147
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1133,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            147,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1133,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            322,
+            515,
+            411
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0001,
+        "elapsed_ms": 111.412
+      },
+      "image_sha256": "9e4eeeed841d1ff63a98ac92a9256edc355c42c0bca1407edc735fd6a2ef76ac"
+    },
+    {
+      "wafer_id": "wafer_015",
+      "image_relpath": "images/wafer_015.png",
+      "label_relpath": "labels/wafer_015.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            144
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1136,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            144,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1136,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            322,
+            515,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            738,
+            619,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            842,
+            827,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            530,
+            411,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            946,
+            931,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            530,
+            827,
+            619
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0004,
+        "elapsed_ms": 101.687
+      },
+      "image_sha256": "7f7c422eda47d013f08fdc8241a5b505251d98d055e59fdb6bd6b92b93c922b8"
+    },
+    {
+      "wafer_id": "wafer_016",
+      "image_relpath": "images/wafer_016.png",
+      "label_relpath": "labels/wafer_016.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            738,
+            619,
+            827
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0,
+        "elapsed_ms": 115.197
+      },
+      "image_sha256": "0602c1c769af71c2e99d95c4ed10060b43fb94c1d44cbbc4ee4d325ac61a6a11"
+    },
+    {
+      "wafer_id": "wafer_017",
+      "image_relpath": "images/wafer_017.png",
+      "label_relpath": "labels/wafer_017.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            140
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1140,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            140,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1140,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            738,
+            931,
+            827
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0007,
+        "elapsed_ms": 112.414
+      },
+      "image_sha256": "5c34ec205ba9b8587729a15444a856a5129370b6dc80bd61e40780e247a77ba7"
+    },
+    {
+      "wafer_id": "wafer_018",
+      "image_relpath": "images/wafer_018.png",
+      "label_relpath": "labels/wafer_018.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            135
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1145,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            135,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1145,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            426,
+            723,
+            515
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0,
+        "elapsed_ms": 103.85
+      },
+      "image_sha256": "b3d38aba6cc7c4cee8e167135df773084019f399e7ad3ad1a51a1516797934c4"
+    },
+    {
+      "wafer_id": "wafer_019",
+      "image_relpath": "images/wafer_019.png",
+      "label_relpath": "labels/wafer_019.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            145
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1135,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            145,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1135,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            530,
+            1035,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            946,
+            515,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            842,
+            515,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            842,
+            723,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            426,
+            515,
+            515
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            738,
+            723,
+            827
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0007,
+        "elapsed_ms": 105.378
+      },
+      "image_sha256": "31a752332ec7284368a484383c941e7eaf4813a1c8a6fabba32f8b9fed48fee0"
+    },
+    {
+      "wafer_id": "wafer_020",
+      "image_relpath": "images/wafer_020.png",
+      "label_relpath": "labels/wafer_020.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            140
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1140,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            140,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1140,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            530,
+            619,
+            619
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0002,
+        "elapsed_ms": 107.745
+      },
+      "image_sha256": "0ad867ef80dab246e588d54745b340f099be37364fa8b56481260300cada0d0d"
+    },
+    {
+      "wafer_id": "wafer_021",
+      "image_relpath": "images/wafer_021.png",
+      "label_relpath": "labels/wafer_021.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            142
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1138,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            142,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1138,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            634,
+            515,
+            723
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 107.098
+      },
+      "image_sha256": "1c9f4805e94d9aaa77fda5d0626a54346b8b3ef8e5a389f29fb710b6a4c3ecd9"
+    },
+    {
+      "wafer_id": "wafer_022",
+      "image_relpath": "images/wafer_022.png",
+      "label_relpath": "labels/wafer_022.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            322,
+            931,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            218,
+            619,
+            307
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0004,
+        "elapsed_ms": 103.51
+      },
+      "image_sha256": "cb752dc125a43d9c527cc63d62d4de6b7d69fc311361b22fdabfe6e4bb4c080c"
+    },
+    {
+      "wafer_id": "wafer_023",
+      "image_relpath": "images/wafer_023.png",
+      "label_relpath": "labels/wafer_023.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            134
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1146,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            134,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1146,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            218,
+            931,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            530,
+            723,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            322,
+            515,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            842,
+            931,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            738,
+            723,
+            827
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0003,
+        "elapsed_ms": 108.901
+      },
+      "image_sha256": "b1c1aef3a40960f9395f67348370d7f5b5f2778882b2db049de6ddb504d08177"
+    },
+    {
+      "wafer_id": "wafer_024",
+      "image_relpath": "images/wafer_024.png",
+      "label_relpath": "labels/wafer_024.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            131
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1149,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            131,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1149,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            426,
+            411,
+            515
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            530,
+            515,
+            619
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 3,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0011,
+        "elapsed_ms": 137.19
+      },
+      "image_sha256": "e250f77d233f74d659473dcb6803ad5e48f496c5d549392d48fe76cdbbf121d1"
+    },
+    {
+      "wafer_id": "wafer_025",
+      "image_relpath": "images/wafer_025.png",
+      "label_relpath": "labels/wafer_025.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            134
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1146,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            134,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1146,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            530,
+            307,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            634,
+            307,
+            723
+          ]
+        }
+      ],
+      "num_defects": 9,
+      "defects_by_class": {
+        "0": 3,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0003,
+        "elapsed_ms": 135.134
+      },
+      "image_sha256": "f5c98b060252bd8e847e45ce67d650ce09e970efae7ee60ae6e738172d9aa581"
+    },
+    {
+      "wafer_id": "wafer_026",
+      "image_relpath": "images/wafer_026.png",
+      "label_relpath": "labels/wafer_026.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            128
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1152,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            128,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1152,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            842,
+            723,
+            931
+          ]
+        }
+      ],
+      "num_defects": 9,
+      "defects_by_class": {
+        "0": 3,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 104.392
+      },
+      "image_sha256": "6307be67a588d3452c40e22bb8cef6f8211677801ab17cb85aba8f69905603b8"
+    },
+    {
+      "wafer_id": "wafer_027",
+      "image_relpath": "images/wafer_027.png",
+      "label_relpath": "labels/wafer_027.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            146
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1134,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            146,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1134,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            218,
+            827,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            322,
+            515,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            322,
+            411,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            322,
+            931,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            946,
+            931,
+            1035
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 98.666
+      },
+      "image_sha256": "234494597f1d3e1f1c83a11ca4419759c306a53f5ba3e41b23c13a1cf1064715"
+    },
+    {
+      "wafer_id": "wafer_028",
+      "image_relpath": "images/wafer_028.png",
+      "label_relpath": "labels/wafer_028.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            322,
+            931,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            634,
+            619,
+            723
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0011,
+        "elapsed_ms": 107.881
+      },
+      "image_sha256": "ef59a25b44e6bf7eab2a466ae446c61d93c0c7a6ac3bc27b0b4ab84bddfd9a6d"
+    },
+    {
+      "wafer_id": "wafer_029",
+      "image_relpath": "images/wafer_029.png",
+      "label_relpath": "labels/wafer_029.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            149
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1131,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            149,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1131,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            738,
+            411,
+            827
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0001,
+        "elapsed_ms": 100.126
+      },
+      "image_sha256": "b0028e16f8943f7bd04c58916c62913cf7db744e0c14b3f0b835bbc98a5ca73a"
+    },
+    {
+      "wafer_id": "wafer_030",
+      "image_relpath": "images/wafer_030.png",
+      "label_relpath": "labels/wafer_030.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            144
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1136,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            144,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1136,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            946,
+            515,
+            1035
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0008,
+        "elapsed_ms": 107.93
+      },
+      "image_sha256": "cea1854c6355f69e5064b6b657d8fc9bdaf83a1e078c255941cbefbadaaae421"
+    },
+    {
+      "wafer_id": "wafer_031",
+      "image_relpath": "images/wafer_031.png",
+      "label_relpath": "labels/wafer_031.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            138
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1142,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            138,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1142,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            634,
+            307,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            530,
+            307,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            322,
+            827,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            530,
+            1035,
+            619
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 100.706
+      },
+      "image_sha256": "9394954aa5548b5c38e8fae98caa02a3a4c438f28c5d69deafac049dc048835c"
+    },
+    {
+      "wafer_id": "wafer_032",
+      "image_relpath": "images/wafer_032.png",
+      "label_relpath": "labels/wafer_032.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            322,
+            931,
+            411
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0003,
+        "elapsed_ms": 104.972
+      },
+      "image_sha256": "b3628c047da840cbad7471e78d929edc41c2f698db8153e9e199356f6b6c7e88"
+    },
+    {
+      "wafer_id": "wafer_033",
+      "image_relpath": "images/wafer_033.png",
+      "label_relpath": "labels/wafer_033.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            128
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1152,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            128,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1152,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            530,
+            307,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            842,
+            1035,
+            931
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0003,
+        "elapsed_ms": 99.157
+      },
+      "image_sha256": "abe81662f556474f6f2e8fca560993b45805363149259ddb80b2eafa96685002"
+    },
+    {
+      "wafer_id": "wafer_034",
+      "image_relpath": "images/wafer_034.png",
+      "label_relpath": "labels/wafer_034.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            322,
+            515,
+            411
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0005,
+        "elapsed_ms": 101.782
+      },
+      "image_sha256": "bf1b9ea5ae15cf8b39c16856f47140f20afb1a6454d00ce50f6c53dbd88ce116"
+    },
+    {
+      "wafer_id": "wafer_035",
+      "image_relpath": "images/wafer_035.png",
+      "label_relpath": "labels/wafer_035.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            135
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1145,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            135,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1145,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            946,
+            827,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            738,
+            827,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            530,
+            827,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            738,
+            411,
+            827
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0001,
+        "elapsed_ms": 101.609
+      },
+      "image_sha256": "db722e1f8605b5975136f651398d6e5c8cfc78263e076ac9103a1f513b90be57"
+    },
+    {
+      "wafer_id": "wafer_036",
+      "image_relpath": "images/wafer_036.png",
+      "label_relpath": "labels/wafer_036.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            738,
+            827,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            738,
+            307,
+            827
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 3,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0002,
+        "elapsed_ms": 97.845
+      },
+      "image_sha256": "d31cc5110dbf58c86b6f7b783925f341e9559fa595689a5554141e0727d6b7b5"
+    },
+    {
+      "wafer_id": "wafer_037",
+      "image_relpath": "images/wafer_037.png",
+      "label_relpath": "labels/wafer_037.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            136
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1144,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            136,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1144,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            738,
+            931,
+            827
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 99.646
+      },
+      "image_sha256": "b2e902bac2269b20ad59ace1daaf4ecc0781ffca916786156a1d499390b63ee0"
+    },
+    {
+      "wafer_id": "wafer_038",
+      "image_relpath": "images/wafer_038.png",
+      "label_relpath": "labels/wafer_038.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            530,
+            307,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            218,
+            515,
+            307
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0008,
+        "elapsed_ms": 101.884
+      },
+      "image_sha256": "12d2d2e9140634317f1dc845e45f30c927ae48c343fd5b15914ea1b1c290bd02"
+    },
+    {
+      "wafer_id": "wafer_039",
+      "image_relpath": "images/wafer_039.png",
+      "label_relpath": "labels/wafer_039.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            127
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1153,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            127,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1153,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            842,
+            1035,
+            931
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            738,
+            723,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            218,
+            931,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            738,
+            619,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            634,
+            619,
+            723
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0009,
+        "elapsed_ms": 101.477
+      },
+      "image_sha256": "97dec9c1a5bd78f4bc4d2719ede8baa04069b4d98610353dd8fd456e0f3973a8"
+    },
+    {
+      "wafer_id": "wafer_040",
+      "image_relpath": "images/wafer_040.png",
+      "label_relpath": "labels/wafer_040.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            134
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1146,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            134,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1146,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            218,
+            827,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            946,
+            723,
+            1035
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0001,
+        "elapsed_ms": 123.052
+      },
+      "image_sha256": "00feed1364f5d1b0c9e06be503d6b4e38f15860c2e07d8146c485abe672bc425"
+    },
+    {
+      "wafer_id": "wafer_041",
+      "image_relpath": "images/wafer_041.png",
+      "label_relpath": "labels/wafer_041.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            132
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1148,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            132,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1148,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            426,
+            411,
+            515
+          ]
+        }
+      ],
+      "num_defects": 7,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0002,
+        "elapsed_ms": 117.22
+      },
+      "image_sha256": "720843d934f524672e2c0a9b6d2a5539142af32881f65f8d8ea2911bdfe8f893"
+    },
+    {
+      "wafer_id": "wafer_042",
+      "image_relpath": "images/wafer_042.png",
+      "label_relpath": "labels/wafer_042.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            530,
+            1035,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            842,
+            1035,
+            931
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0004,
+        "elapsed_ms": 119.576
+      },
+      "image_sha256": "0776fd9e7462472024743b609b34b23f3c86419f43c520579e36df7f7bbd1bfe"
+    },
+    {
+      "wafer_id": "wafer_043",
+      "image_relpath": "images/wafer_043.png",
+      "label_relpath": "labels/wafer_043.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            143
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1137,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            143,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1137,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            738,
+            619,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            530,
+            931,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            218,
+            827,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            322,
+            827,
+            411
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            530,
+            411,
+            619
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0002,
+        "elapsed_ms": 122.061
+      },
+      "image_sha256": "9c9ca1f6b3fc2e97b66d0da25fbb9290a65468542c74be5e1be273c73926c566"
+    },
+    {
+      "wafer_id": "wafer_044",
+      "image_relpath": "images/wafer_044.png",
+      "label_relpath": "labels/wafer_044.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam"
+      ],
+      "distractors": [
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            634,
+            842,
+            723,
+            931
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.0009,
+        "elapsed_ms": 114.258
+      },
+      "image_sha256": "c8aa9cbd914b75c1500df310a9eec890d242800f2bb45b737c8b635859770872"
+    },
+    {
+      "wafer_id": "wafer_045",
+      "image_relpath": "images/wafer_045.png",
+      "label_relpath": "labels/wafer_045.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            142
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1138,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            142,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1138,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            946,
+            827,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            842,
+            218,
+            931,
+            307
+          ]
+        }
+      ],
+      "num_defects": 8,
+      "defects_by_class": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": 0.001,
+        "elapsed_ms": 117.491
+      },
+      "image_sha256": "72b5515578454c7a3c0a20446166cd74de622e726b454f14b578d28c76c45c2f"
+    },
+    {
+      "wafer_id": "wafer_046",
+      "image_relpath": "images/wafer_046.png",
+      "label_relpath": "labels/wafer_046.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": false,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            131
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1149,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            131,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1149,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            738,
+            411,
+            827
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            322,
+            322,
+            411,
+            411
+          ]
+        }
+      ],
+      "num_defects": 6,
+      "defects_by_class": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0001,
+        "elapsed_ms": 128.826
+      },
+      "image_sha256": "72077e117d21197d18a7370784086006d195180c69318dcd5d44128d9820a45b"
+    },
+    {
+      "wafer_id": "wafer_047",
+      "image_relpath": "images/wafer_047.png",
+      "label_relpath": "labels/wafer_047.txt",
+      "width": 1280,
+      "height": 1280,
+      "is_hard_negative": true,
+      "hard_negative_types": [
+        "copper_frame_false_delam",
+        "dark_edge"
+      ],
+      "distractors": [
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            70,
+            760,
+            149
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            520,
+            1131,
+            760,
+            1210
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            70,
+            520,
+            149,
+            760
+          ]
+        },
+        {
+          "type": "dark_edge",
+          "bbox": [
+            1131,
+            520,
+            1210,
+            760
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            738,
+            218,
+            827,
+            307
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            946,
+            530,
+            1035,
+            619
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            946,
+            515,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            530,
+            946,
+            619,
+            1035
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            218,
+            634,
+            307,
+            723
+          ]
+        },
+        {
+          "type": "copper_frame_false_delam",
+          "bbox": [
+            426,
+            218,
+            515,
+            307
+          ]
+        }
+      ],
+      "num_defects": 0,
+      "defects_by_class": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "cpp_preprocess": {
+        "used_cpp_bridge": true,
+        "source_output_file": "wafer_detect_8bit.png",
+        "status_code": 0,
+        "status_name": "WAFER_OK",
+        "stage1_shift_px": -0.0001,
+        "elapsed_ms": 100.472
+      },
+      "image_sha256": "66074ea965de7ecc81868b8103930cc9609c7755f705c068b09b9079d89e0398"
+    }
+  ]
+}

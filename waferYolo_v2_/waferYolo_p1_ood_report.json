@@ -1,0 +1,897 @@
+{
+  "schema": "waferYolo_p1_ood_report_v1",
+  "generated_at": "2026-12-24 16:52:29",
+  "baseline_ood": {
+    "yolo11n_seg": {
+      "weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\baseline\\yolo11n_seg\\best.pt",
+      "conf": 0.15,
+      "tiles_evaluated": 1440,
+      "wafers_evaluated": 160,
+      "hn_wafers_count": 50,
+      "elapsed_sec": 31.48,
+      "overall": {
+        "gt": 2886,
+        "tp": 1967,
+        "fp": 2230,
+        "fn": 919,
+        "recall": 0.6816,
+        "recall_ci95": [
+          0.6643,
+          0.6983
+        ],
+        "precision": 0.4687,
+        "precision_ci95": [
+          0.4536,
+          0.4838
+        ],
+        "f1": 0.5554,
+        "void_recall": 0.6069,
+        "delam_recall": 0.6142,
+        "white_bump_recall": 0.8787,
+        "weak_recall": 0.5129,
+        "weak_ci95": [
+          0.4808,
+          0.5449
+        ],
+        "weak_tp_gt": "477/930",
+        "cross_seam_recall": 0.6383,
+        "hn_fp_boxes": 494,
+        "bubble_fp": 60
+      },
+      "by_scenario": {
+        "ood_defocus_psf": {
+          "gt": 737,
+          "tp": 561,
+          "fp": 496,
+          "fn": 176,
+          "recall": 0.7612,
+          "recall_ci95": [
+            0.7291,
+            0.7906
+          ],
+          "precision": 0.5307,
+          "precision_ci95": [
+            0.5006,
+            0.5607
+          ],
+          "f1": 0.6254,
+          "void_recall": 0.6733,
+          "delam_recall": 0.7377,
+          "white_bump_recall": 0.9316,
+          "weak_recall": 0.6062,
+          "weak_ci95": [
+            0.5455,
+            0.6637
+          ],
+          "weak_tp_gt": "157/259",
+          "cross_seam_recall": 0.7414,
+          "hn_fp_boxes": 113,
+          "bubble_fp": 10
+        },
+        "ood_extreme_gain_drift": {
+          "gt": 710,
+          "tp": 525,
+          "fp": 366,
+          "fn": 185,
+          "recall": 0.7394,
+          "recall_ci95": [
+            0.7059,
+            0.7704
+          ],
+          "precision": 0.5892,
+          "precision_ci95": [
+            0.5566,
+            0.6211
+          ],
+          "f1": 0.6558,
+          "void_recall": 0.7029,
+          "delam_recall": 0.6681,
+          "white_bump_recall": 0.8776,
+          "weak_recall": 0.5323,
+          "weak_ci95": [
+            0.4701,
+            0.5934
+          ],
+          "weak_tp_gt": "132/248",
+          "cross_seam_recall": 0.6977,
+          "hn_fp_boxes": 84,
+          "bubble_fp": 11
+        },
+        "ood_heavy_mult_speckle": {
+          "gt": 672,
+          "tp": 320,
+          "fp": 936,
+          "fn": 352,
+          "recall": 0.4762,
+          "recall_ci95": [
+            0.4387,
+            0.514
+          ],
+          "precision": 0.2548,
+          "precision_ci95": [
+            0.2315,
+            0.2796
+          ],
+          "f1": 0.332,
+          "void_recall": 0.3417,
+          "delam_recall": 0.3925,
+          "white_bump_recall": 0.7833,
+          "weak_recall": 0.3268,
+          "weak_ci95": [
+            0.2663,
+            0.3937
+          ],
+          "weak_tp_gt": "67/205",
+          "cross_seam_recall": 0.3719,
+          "hn_fp_boxes": 239,
+          "bubble_fp": 5
+        },
+        "ood_unseen_layout_bubbles": {
+          "gt": 767,
+          "tp": 561,
+          "fp": 432,
+          "fn": 206,
+          "recall": 0.7314,
+          "recall_ci95": [
+            0.699,
+            0.7616
+          ],
+          "precision": 0.565,
+          "precision_ci95": [
+            0.5339,
+            0.5955
+          ],
+          "f1": 0.6375,
+          "void_recall": 0.6964,
+          "delam_recall": 0.6312,
+          "white_bump_recall": 0.9154,
+          "weak_recall": 0.555,
+          "weak_ci95": [
+            0.4887,
+            0.6195
+          ],
+          "weak_tp_gt": "121/218",
+          "cross_seam_recall": 0.6997,
+          "hn_fp_boxes": 58,
+          "bubble_fp": 34
+        }
+      },
+      "wafer_overkill_50hn": {
+        "raw_fp_wafers": "50/50",
+        "raw_overkill_rate": 1.0,
+        "raw_overkill_ci95": [
+          0.9287,
+          1.0
+        ],
+        "filtered_min_area_px": 100,
+        "filtered_fp_wafers": "50/50",
+        "filtered_overkill_rate": 1.0,
+        "filtered_overkill_ci95": [
+          0.9287,
+          1.0
+        ],
+        "filtered_clean_pass_rate": 0.0
+      }
+    },
+    "yolo26n_seg": {
+      "weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\baseline\\yolo26n_seg\\best.pt",
+      "conf": 0.15,
+      "tiles_evaluated": 1440,
+      "wafers_evaluated": 160,
+      "hn_wafers_count": 50,
+      "elapsed_sec": 24.39,
+      "overall": {
+        "gt": 2886,
+        "tp": 1764,
+        "fp": 701,
+        "fn": 1122,
+        "recall": 0.6112,
+        "recall_ci95": [
+          0.5933,
+          0.6289
+        ],
+        "precision": 0.7156,
+        "precision_ci95": [
+          0.6975,
+          0.7331
+        ],
+        "f1": 0.6593,
+        "void_recall": 0.5164,
+        "delam_recall": 0.732,
+        "white_bump_recall": 0.6037,
+        "weak_recall": 0.4032,
+        "weak_ci95": [
+          0.3722,
+          0.4351
+        ],
+        "weak_tp_gt": "375/930",
+        "cross_seam_recall": 0.6473,
+        "hn_fp_boxes": 45,
+        "bubble_fp": 41
+      },
+      "by_scenario": {
+        "ood_defocus_psf": {
+          "gt": 737,
+          "tp": 456,
+          "fp": 151,
+          "fn": 281,
+          "recall": 0.6187,
+          "recall_ci95": [
+            0.5831,
+            0.6531
+          ],
+          "precision": 0.7512,
+          "precision_ci95": [
+            0.7153,
+            0.784
+          ],
+          "f1": 0.6785,
+          "void_recall": 0.5347,
+          "delam_recall": 0.8033,
+          "white_bump_recall": 0.5158,
+          "weak_recall": 0.4324,
+          "weak_ci95": [
+            0.3735,
+            0.4933
+          ],
+          "weak_tp_gt": "112/259",
+          "cross_seam_recall": 0.6759,
+          "hn_fp_boxes": 9,
+          "bubble_fp": 0
+        },
+        "ood_extreme_gain_drift": {
+          "gt": 710,
+          "tp": 498,
+          "fp": 159,
+          "fn": 212,
+          "recall": 0.7014,
+          "recall_ci95": [
+            0.6667,
+            0.7339
+          ],
+          "precision": 0.758,
+          "precision_ci95": [
+            0.7238,
+            0.7892
+          ],
+          "f1": 0.7286,
+          "void_recall": 0.5833,
+          "delam_recall": 0.8193,
+          "white_bump_recall": 0.7245,
+          "weak_recall": 0.4758,
+          "weak_ci95": [
+            0.4145,
+            0.5379
+          ],
+          "weak_tp_gt": "118/248",
+          "cross_seam_recall": 0.7636,
+          "hn_fp_boxes": 1,
+          "bubble_fp": 5
+        },
+        "ood_heavy_mult_speckle": {
+          "gt": 672,
+          "tp": 287,
+          "fp": 166,
+          "fn": 385,
+          "recall": 0.4271,
+          "recall_ci95": [
+            0.3902,
+            0.4648
+          ],
+          "precision": 0.6336,
+          "precision_ci95": [
+            0.5882,
+            0.6766
+          ],
+          "f1": 0.5102,
+          "void_recall": 0.3201,
+          "delam_recall": 0.514,
+          "white_bump_recall": 0.4889,
+          "weak_recall": 0.2439,
+          "weak_ci95": [
+            0.1902,
+            0.307
+          ],
+          "weak_tp_gt": "50/205",
+          "cross_seam_recall": 0.405,
+          "hn_fp_boxes": 14,
+          "bubble_fp": 2
+        },
+        "ood_unseen_layout_bubbles": {
+          "gt": 767,
+          "tp": 523,
+          "fp": 225,
+          "fn": 244,
+          "recall": 0.6819,
+          "recall_ci95": [
+            0.6481,
+            0.7139
+          ],
+          "precision": 0.6992,
+          "precision_ci95": [
+            0.6654,
+            0.731
+          ],
+          "f1": 0.6904,
+          "void_recall": 0.6172,
+          "delam_recall": 0.7643,
+          "white_bump_recall": 0.6716,
+          "weak_recall": 0.4358,
+          "weak_ci95": [
+            0.3716,
+            0.5022
+          ],
+          "weak_tp_gt": "95/218",
+          "cross_seam_recall": 0.7125,
+          "hn_fp_boxes": 21,
+          "bubble_fp": 34
+        }
+      },
+      "wafer_overkill_50hn": {
+        "raw_fp_wafers": "21/50",
+        "raw_overkill_rate": 0.42,
+        "raw_overkill_ci95": [
+          0.2938,
+          0.5577
+        ],
+        "filtered_min_area_px": 100,
+        "filtered_fp_wafers": "20/50",
+        "filtered_overkill_rate": 0.4,
+        "filtered_overkill_ci95": [
+          0.2761,
+          0.5382
+        ],
+        "filtered_clean_pass_rate": 0.6
+      }
+    }
+  },
+  "p1_train": {
+    "train_records": {
+      "yolo11n_seg": {
+        "model_key": "yolo11n_seg",
+        "init_weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\baseline\\yolo11n_seg\\best.pt",
+        "best_pt_relpath": "yolo11n_seg/best.pt",
+        "best_pt_sha256": "8172956e674eef18999f7702194b5e13954bcbbc5829f062af0d8c2e7f7b455c",
+        "train_elapsed_sec": 1065.42,
+        "epochs": 25,
+        "lr0": 0.003,
+        "perturbation_stats": {
+          "batches_seen": 2900,
+          "images_perturbed": 13901
+        }
+      },
+      "yolo26n_seg": {
+        "model_key": "yolo26n_seg",
+        "init_weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\baseline\\yolo26n_seg\\best.pt",
+        "best_pt_relpath": "yolo26n_seg/best.pt",
+        "best_pt_sha256": "9bf6c03f6086ae84e145078f3212c91eb4edfd9a46e6d49df0f78ca71bdd4d65",
+        "train_elapsed_sec": 1346.75,
+        "epochs": 25,
+        "lr0": 0.003,
+        "perturbation_stats": {
+          "batches_seen": 2900,
+          "images_perturbed": 13972
+        }
+      }
+    },
+    "in_domain_val": {
+      "yolo11n_seg": {
+        "weights_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo11n_seg\\best.pt",
+        "head_type": "Segment",
+        "conf": 0.15,
+        "iou_match": 0.45,
+        "val_tile_count": 81,
+        "val_wafer_count": 9,
+        "hard_neg_empty_tiles": 21,
+        "hard_neg_fp_tiles": 1,
+        "hard_neg_fp_boxes": 2,
+        "fp_per_wafer": 2.111,
+        "hn_fp_per_hn_wafer": 0.0,
+        "total_gt": 183,
+        "total_pred": 201,
+        "pred_to_gt_ratio": 1.0984,
+        "total_tp": 182,
+        "total_fp": 19,
+        "total_fn": 1,
+        "total_recall": 0.9945,
+        "total_precision": 0.9055,
+        "total_f1": 0.9479,
+        "weak_gt": 43,
+        "weak_tp": 43,
+        "weak_recall": 1.0,
+        "cross_seam_gt": 76,
+        "cross_seam_tp": 75,
+        "cross_seam_recall": 0.9868,
+        "avg_infer_ms": 25.468,
+        "per_class": {
+          "void": {
+            "class_id": 0,
+            "gt": 82,
+            "pred": 90,
+            "tp": 81,
+            "fp": 9,
+            "fn": 1,
+            "recall": 0.9878,
+            "precision": 0.9,
+            "f1": 0.9419
+          },
+          "delam": {
+            "class_id": 1,
+            "gt": 69,
+            "pred": 77,
+            "tp": 69,
+            "fp": 8,
+            "fn": 0,
+            "recall": 1.0,
+            "precision": 0.8961,
+            "f1": 0.9452
+          },
+          "white_bump": {
+            "class_id": 2,
+            "gt": 32,
+            "pred": 34,
+            "tp": 32,
+            "fp": 2,
+            "fn": 0,
+            "recall": 1.0,
+            "precision": 0.9412,
+            "f1": 0.9697
+          }
+        },
+        "details": []
+      },
+      "yolo26n_seg": {
+        "weights_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo26n_seg\\best.pt",
+        "head_type": "Segment26",
+        "conf": 0.15,
+        "iou_match": 0.45,
+        "val_tile_count": 81,
+        "val_wafer_count": 9,
+        "hard_neg_empty_tiles": 21,
+        "hard_neg_fp_tiles": 1,
+        "hard_neg_fp_boxes": 1,
+        "fp_per_wafer": 2.667,
+        "hn_fp_per_hn_wafer": 0.0,
+        "total_gt": 183,
+        "total_pred": 204,
+        "pred_to_gt_ratio": 1.1148,
+        "total_tp": 180,
+        "total_fp": 24,
+        "total_fn": 3,
+        "total_recall": 0.9836,
+        "total_precision": 0.8824,
+        "total_f1": 0.9303,
+        "weak_gt": 43,
+        "weak_tp": 43,
+        "weak_recall": 1.0,
+        "cross_seam_gt": 76,
+        "cross_seam_tp": 73,
+        "cross_seam_recall": 0.9605,
+        "avg_infer_ms": 28.086,
+        "per_class": {
+          "void": {
+            "class_id": 0,
+            "gt": 82,
+            "pred": 93,
+            "tp": 81,
+            "fp": 12,
+            "fn": 1,
+            "recall": 0.9878,
+            "precision": 0.871,
+            "f1": 0.9257
+          },
+          "delam": {
+            "class_id": 1,
+            "gt": 69,
+            "pred": 76,
+            "tp": 67,
+            "fp": 9,
+            "fn": 2,
+            "recall": 0.971,
+            "precision": 0.8816,
+            "f1": 0.9241
+          },
+          "white_bump": {
+            "class_id": 2,
+            "gt": 32,
+            "pred": 35,
+            "tp": 32,
+            "fp": 3,
+            "fn": 0,
+            "recall": 1.0,
+            "precision": 0.9143,
+            "f1": 0.9552
+          }
+        },
+        "details": []
+      }
+    }
+  },
+  "p1_ood": {
+    "yolo11n_seg": {
+      "weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo11n_seg\\best.pt",
+      "conf": 0.15,
+      "tiles_evaluated": 1440,
+      "wafers_evaluated": 160,
+      "hn_wafers_count": 50,
+      "elapsed_sec": 23.77,
+      "overall": {
+        "gt": 2886,
+        "tp": 2751,
+        "fp": 737,
+        "fn": 135,
+        "recall": 0.9532,
+        "recall_ci95": [
+          0.9449,
+          0.9603
+        ],
+        "precision": 0.7887,
+        "precision_ci95": [
+          0.7748,
+          0.8019
+        ],
+        "f1": 0.8632,
+        "void_recall": 0.9405,
+        "delam_recall": 0.9896,
+        "white_bump_recall": 0.927,
+        "weak_recall": 0.9097,
+        "weak_ci95": [
+          0.8895,
+          0.9265
+        ],
+        "weak_tp_gt": "846/930",
+        "cross_seam_recall": 0.9556,
+        "hn_fp_boxes": 58,
+        "bubble_fp": 3
+      },
+      "by_scenario": {
+        "ood_defocus_psf": {
+          "gt": 737,
+          "tp": 728,
+          "fp": 226,
+          "fn": 9,
+          "recall": 0.9878,
+          "recall_ci95": [
+            0.977,
+            0.9936
+          ],
+          "precision": 0.7631,
+          "precision_ci95": [
+            0.7351,
+            0.789
+          ],
+          "f1": 0.861,
+          "void_recall": 0.9868,
+          "delam_recall": 0.9918,
+          "white_bump_recall": 0.9842,
+          "weak_recall": 0.9807,
+          "weak_ci95": [
+            0.9556,
+            0.9917
+          ],
+          "weak_tp_gt": "254/259",
+          "cross_seam_recall": 0.9828,
+          "hn_fp_boxes": 27,
+          "bubble_fp": 1
+        },
+        "ood_extreme_gain_drift": {
+          "gt": 710,
+          "tp": 687,
+          "fp": 127,
+          "fn": 23,
+          "recall": 0.9676,
+          "recall_ci95": [
+            0.9519,
+            0.9783
+          ],
+          "precision": 0.844,
+          "precision_ci95": [
+            0.8174,
+            0.8673
+          ],
+          "f1": 0.9016,
+          "void_recall": 0.9601,
+          "delam_recall": 0.9958,
+          "white_bump_recall": 0.9439,
+          "weak_recall": 0.9274,
+          "weak_ci95": [
+            0.8882,
+            0.9536
+          ],
+          "weak_tp_gt": "230/248",
+          "cross_seam_recall": 0.9574,
+          "hn_fp_boxes": 3,
+          "bubble_fp": 1
+        },
+        "ood_heavy_mult_speckle": {
+          "gt": 672,
+          "tp": 589,
+          "fp": 218,
+          "fn": 83,
+          "recall": 0.8765,
+          "recall_ci95": [
+            0.8495,
+            0.8992
+          ],
+          "precision": 0.7299,
+          "precision_ci95": [
+            0.6982,
+            0.7594
+          ],
+          "f1": 0.7965,
+          "void_recall": 0.8345,
+          "delam_recall": 0.9953,
+          "white_bump_recall": 0.8,
+          "weak_recall": 0.7756,
+          "weak_ci95": [
+            0.7137,
+            0.8273
+          ],
+          "weak_tp_gt": "159/205",
+          "cross_seam_recall": 0.8884,
+          "hn_fp_boxes": 19,
+          "bubble_fp": 1
+        },
+        "ood_unseen_layout_bubbles": {
+          "gt": 767,
+          "tp": 747,
+          "fp": 166,
+          "fn": 20,
+          "recall": 0.9739,
+          "recall_ci95": [
+            0.9601,
+            0.9831
+          ],
+          "precision": 0.8182,
+          "precision_ci95": [
+            0.7918,
+            0.8418
+          ],
+          "f1": 0.8893,
+          "void_recall": 0.9736,
+          "delam_recall": 0.9772,
+          "white_bump_recall": 0.9701,
+          "weak_recall": 0.9312,
+          "weak_ci95": [
+            0.8896,
+            0.9579
+          ],
+          "weak_tp_gt": "203/218",
+          "cross_seam_recall": 0.9808,
+          "hn_fp_boxes": 9,
+          "bubble_fp": 0
+        }
+      },
+      "wafer_overkill_50hn": {
+        "raw_fp_wafers": "23/50",
+        "raw_overkill_rate": 0.46,
+        "raw_overkill_ci95": [
+          0.3297,
+          0.596
+        ],
+        "filtered_min_area_px": 100,
+        "filtered_fp_wafers": "22/50",
+        "filtered_overkill_rate": 0.44,
+        "filtered_overkill_ci95": [
+          0.3116,
+          0.5769
+        ],
+        "filtered_clean_pass_rate": 0.56
+      }
+    },
+    "yolo26n_seg": {
+      "weights": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo26n_seg\\best.pt",
+      "conf": 0.15,
+      "tiles_evaluated": 1440,
+      "wafers_evaluated": 160,
+      "hn_wafers_count": 50,
+      "elapsed_sec": 25.38,
+      "overall": {
+        "gt": 2886,
+        "tp": 2753,
+        "fp": 773,
+        "fn": 133,
+        "recall": 0.9539,
+        "recall_ci95": [
+          0.9456,
+          0.961
+        ],
+        "precision": 0.7808,
+        "precision_ci95": [
+          0.7668,
+          0.7941
+        ],
+        "f1": 0.8587,
+        "void_recall": 0.9448,
+        "delam_recall": 0.9802,
+        "white_bump_recall": 0.9348,
+        "weak_recall": 0.8978,
+        "weak_ci95": [
+          0.8767,
+          0.9157
+        ],
+        "weak_tp_gt": "835/930",
+        "cross_seam_recall": 0.9601,
+        "hn_fp_boxes": 91,
+        "bubble_fp": 2
+      },
+      "by_scenario": {
+        "ood_defocus_psf": {
+          "gt": 737,
+          "tp": 718,
+          "fp": 206,
+          "fn": 19,
+          "recall": 0.9742,
+          "recall_ci95": [
+            0.9601,
+            0.9834
+          ],
+          "precision": 0.7771,
+          "precision_ci95": [
+            0.7491,
+            0.8027
+          ],
+          "f1": 0.8646,
+          "void_recall": 0.9703,
+          "delam_recall": 0.9918,
+          "white_bump_recall": 0.9579,
+          "weak_recall": 0.9691,
+          "weak_ci95": [
+            0.9402,
+            0.9843
+          ],
+          "weak_tp_gt": "251/259",
+          "cross_seam_recall": 0.9793,
+          "hn_fp_boxes": 26,
+          "bubble_fp": 2
+        },
+        "ood_extreme_gain_drift": {
+          "gt": 710,
+          "tp": 689,
+          "fp": 124,
+          "fn": 21,
+          "recall": 0.9704,
+          "recall_ci95": [
+            0.9552,
+            0.9806
+          ],
+          "precision": 0.8475,
+          "precision_ci95": [
+            0.8211,
+            0.8706
+          ],
+          "f1": 0.9048,
+          "void_recall": 0.9855,
+          "delam_recall": 0.979,
+          "white_bump_recall": 0.9388,
+          "weak_recall": 0.9355,
+          "weak_ci95": [
+            0.8978,
+            0.9599
+          ],
+          "weak_tp_gt": "232/248",
+          "cross_seam_recall": 0.969,
+          "hn_fp_boxes": 4,
+          "bubble_fp": 0
+        },
+        "ood_heavy_mult_speckle": {
+          "gt": 672,
+          "tp": 603,
+          "fp": 284,
+          "fn": 69,
+          "recall": 0.8973,
+          "recall_ci95": [
+            0.8721,
+            0.9181
+          ],
+          "precision": 0.6798,
+          "precision_ci95": [
+            0.6484,
+            0.7097
+          ],
+          "f1": 0.7736,
+          "void_recall": 0.8561,
+          "delam_recall": 0.9673,
+          "white_bump_recall": 0.8778,
+          "weak_recall": 0.7366,
+          "weak_ci95": [
+            0.6723,
+            0.7921
+          ],
+          "weak_tp_gt": "151/205",
+          "cross_seam_recall": 0.905,
+          "hn_fp_boxes": 56,
+          "bubble_fp": 0
+        },
+        "ood_unseen_layout_bubbles": {
+          "gt": 767,
+          "tp": 743,
+          "fp": 159,
+          "fn": 24,
+          "recall": 0.9687,
+          "recall_ci95": [
+            0.9539,
+            0.9789
+          ],
+          "precision": 0.8237,
+          "precision_ci95": [
+            0.7975,
+            0.8472
+          ],
+          "f1": 0.8903,
+          "void_recall": 0.9637,
+          "delam_recall": 0.981,
+          "white_bump_recall": 0.9602,
+          "weak_recall": 0.922,
+          "weak_ci95": [
+            0.8787,
+            0.9507
+          ],
+          "weak_tp_gt": "201/218",
+          "cross_seam_recall": 0.9776,
+          "hn_fp_boxes": 5,
+          "bubble_fp": 0
+        }
+      },
+      "wafer_overkill_50hn": {
+        "raw_fp_wafers": "23/50",
+        "raw_overkill_rate": 0.46,
+        "raw_overkill_ci95": [
+          0.3297,
+          0.596
+        ],
+        "filtered_min_area_px": 100,
+        "filtered_fp_wafers": "23/50",
+        "filtered_overkill_rate": 0.46,
+        "filtered_overkill_ci95": [
+          0.3297,
+          0.596
+        ],
+        "filtered_clean_pass_rate": 0.54
+      }
+    }
+  },
+  "p1_onnx": {
+    "verify_stdout": "[PASS] Day 5 v2 验收全部通过 | yaml_level=GREEN_OK | yolo11n_seg: err=0.234% | yolo26n_seg: err=0.362% | wafer_dedup_quant=OK | L1_sha=bc890c751b5f",
+    "summary": {
+      "yolo11n_seg": {
+        "decoder_mode": "standard_nms",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 60,
+        "class_set_match_rate": 1.0,
+        "pt_total_area_um2": 11934036.0,
+        "onnx_total_area_um2": 11914776.0,
+        "total_area_err_pct": 0.1614,
+        "avg_onnx_cpu_ms": 43.15,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3855024.0,
+          "sum_naive_tile_sum_um2": 11945088.0,
+          "naive_overcount_inflation_pct": 209.86,
+          "dedup_vs_gt_err_pct": 4.01,
+          "naive_vs_gt_err_pct": 222.28
+        }
+      },
+      "yolo26n_seg": {
+        "decoder_mode": "nms_free_end2end",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 59,
+        "class_set_match_rate": 0.9833,
+        "pt_total_area_um2": 12062952.0,
+        "onnx_total_area_um2": 12016872.0,
+        "total_area_err_pct": 0.382,
+        "avg_onnx_cpu_ms": 39.7,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3885048.0,
+          "sum_naive_tile_sum_um2": 12047580.0,
+          "naive_overcount_inflation_pct": 210.1,
+          "dedup_vs_gt_err_pct": 4.82,
+          "naive_vs_gt_err_pct": 225.04
+        }
+      }
+    }
+  }
+}

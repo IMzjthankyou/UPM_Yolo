@@ -1,0 +1,29 @@
+{
+  "fixtures": [
+    {
+      "file": "fixture_01_void.png",
+      "is_hard_negative": false,
+      "num_defects": 4,
+      "num_distractors": 6
+    },
+    {
+      "file": "fixture_02_delam.png",
+      "is_hard_negative": false,
+      "num_defects": 3,
+      "num_distractors": 6
+    },
+    {
+      "file": "fixture_03_white_bump.png",
+      "is_hard_negative": false,
+      "num_defects": 4,
+      "num_distractors": 5
+    },
+    {
+      "file": "fixture_04_hard_neg.png",
+      "is_hard_negative": true,
+      "num_defects": 0,
+      "num_distractors": 8
+    }
+  ],
+  "four_channel_dir": "sample_4ch"
+}

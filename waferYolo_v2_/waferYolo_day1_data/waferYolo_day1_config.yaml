@@ -1,0 +1,51 @@
+# Day 1 v2 配置：4 路拼接物理退化高难考卷 + 热插拔真实 4 路良品混合注入接口
+schema_version: waferYolo_day1_v2
+
+# 基础物理参数（换真图时直接修改 pixel_size_um 与 input_source）
+num_images: 48
+image_size: 1280
+pixel_size_um: 6.0
+hard_negative_ratio: 0.25   # 12/48 = 25% 纯硬负样本（严格 >= 20%），配空 .txt
+seed: 20261222
+
+classes:
+  0: void
+  1: delam
+  2: white_bump
+
+# 热插拔输入源配置：
+# - synth_4ch      : 无真图时的 4 路物理退化全链路仿真（真走 C++ v2.5 4 路拼接）
+# - hybrid_4ch_dir : 接入真实机台 4 路良品目录（子目录 <wafer_id>/ch0..ch3.png），在真实底板上做物理混合缺陷注入
+input_source:
+  mode: synth_4ch
+  hybrid_good_4ch_root: ""  # 切到 hybrid_4ch_dir 时填入真实 4 路良品根目录
+
+# C++ v2.5 只读黑盒预处理配置（自动拆算 L1 像素红线指纹 + L2 告警黄线指纹）
+preprocess:
+  exe_path: waferYolo_preprocess_v2.5/build/wafer_preprocess_cli.exe
+  yaml_path: waferYolo_preprocess_v2.5/config/wafer_preprocess.yaml
+  opencv_bin_dir: D:/opencv/build/x64/vc16/bin
+  detect_mode: 0            # 0=HARD_SEAM(中线硬缝，零重影，推荐面积定量)
+
+# 4 路物理退化参数（覆盖 v2.5 Stage 1~5 全部真实产线退化场景）
+four_channel_physics:
+  nominal_overlap_y: 80
+  zigzag_odd_shift_px: [-2, -1, 0, 1, 2]   # Stage 1 往复奇偶行锯齿
+  mech_dx_range: [-4, 4]                    # Stage 2 通道横向机械安装错位 (px)
+  mech_dy_range: [-3, 3]                    # Stage 2 通道纵向重叠偏差 (px)
+  gain_range: [0.82, 1.18]                  # Stage 3 异质探头增益衰减/漂移
+  bias_range: [-5.5, 5.5]                   # Stage 3 探头直流基线漂移
+  shading_slope_max: 0.06                   # Stage 3 单通道水距明暗斜坡
+  speckle_fine_range: [1.5, 4.5]            # Stage 3.5 通道异质细颗粒白噪
+  speckle_coarse_range: [2.0, 5.8]          # Stage 3.5 通道异质焦斑尺度粗散斑
+
+# 反捷径高难缺陷物理参数（移除固定黑环捷径，引入 +22~+45 弱对比度缺陷、跨缝缺陷与高相似铜点干扰）
+synth:
+  wafer_radius_ratio: 0.445
+  die_pitch_px: 104
+  bump_pitch_px: 18
+  focal_spot_sigma_range: [1.35, 2.05]
+  weak_defect_ratio: 0.38                   # ~38% 真缺陷为弱对比度（+24~+45 gray），专治“只认探照灯”假高分
+  dark_rim_prob_defect: 0.50                # 真缺陷仅 50% 带随机强弱暗环（绝不统一画黑环防捷径！）
+  dark_rim_prob_distractor: 0.50            # 50% 硬负铜框/铜点也带微弱暗边（切断“暗边=真缺陷”捷径！）
+  cross_seam_ys: [340, 640, 940]            # 3 条 4 路拼接中线，强制覆盖跨缝缺陷考题

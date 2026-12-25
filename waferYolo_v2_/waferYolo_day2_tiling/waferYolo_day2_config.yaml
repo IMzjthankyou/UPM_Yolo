@@ -1,0 +1,20 @@
+# Day 2 配置：640x640 重叠滑窗切块 + 按源晶圆 8:2 分组划分
+schema_version: waferYolo_day2_v1
+
+# 默认上游数据目录（支持命令行 --upstream 热切换为实验轨）
+upstream_dir: waferYolo_day1_data/out/baseline
+
+# 滑窗切块参数（1280x1280 切 640x640，重叠 >= 128 px 防截断小空洞/白凸点）
+tile_size: 640
+overlap_px: 128
+
+# 裁剪后缺陷保留门限（避免 tile 极边缘出现 1~2 px 碎角鬼标签）
+min_visible_area_ratio: 0.30
+min_clipped_area_px: 24
+
+# 按源晶圆整片分组 8:2 划分 train/val（严禁同片晶圆跨集泄漏）
+train_ratio: 0.80
+split_seed: 20261222
+
+# 可视化叠画图抽检数量
+max_overlay_samples: 16

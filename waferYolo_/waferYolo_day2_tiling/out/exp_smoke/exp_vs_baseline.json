@@ -1,0 +1,55 @@
+{
+  "exp_track": "exp_smoke",
+  "baseline_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "exp_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "baseline_summary": {
+    "train_wafer_count": 39,
+    "val_wafer_count": 9,
+    "train": {
+      "tiles": 351,
+      "empty_tiles": 101,
+      "hard_neg_wafer_tiles": 90,
+      "class_counts": {
+        "void": 194,
+        "delam": 244,
+        "white_bump": 195
+      }
+    },
+    "val": {
+      "tiles": 81,
+      "empty_tiles": 21,
+      "hard_neg_wafer_tiles": 18,
+      "class_counts": {
+        "void": 50,
+        "delam": 50,
+        "white_bump": 56
+      }
+    },
+    "overlay_count": 16
+  },
+  "exp_summary": {
+    "train_wafer_count": 39,
+    "val_wafer_count": 9,
+    "train": {
+      "tiles": 351,
+      "empty_tiles": 101,
+      "hard_neg_wafer_tiles": 90,
+      "class_counts": {
+        "void": 228,
+        "delam": 268,
+        "white_bump": 222
+      }
+    },
+    "val": {
+      "tiles": 81,
+      "empty_tiles": 20,
+      "hard_neg_wafer_tiles": 18,
+      "class_counts": {
+        "void": 54,
+        "delam": 65,
+        "white_bump": 61
+      }
+    },
+    "overlay_count": 16
+  }
+}

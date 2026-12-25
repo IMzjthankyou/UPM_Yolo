@@ -1,0 +1,340 @@
+{
+  "schema": "waferYolo_p0_opt_report_v1",
+  "generated_at": "2026-12-24 14:27:03",
+  "preprocess_benchmark": {
+    "repeats": 8,
+    "output_shape": [
+      1278,
+      1291
+    ],
+    "bit_exact_vs_cli": true,
+    "max_abs_diff_file": 0,
+    "max_abs_diff_mem": 0,
+    "cli_wall_avg_ms": 269.36,
+    "cli_cpp_internal_avg_ms": 156.48,
+    "ctypes_file_avg_ms": 169.99,
+    "ctypes_mem_wall_avg_ms": 133.54,
+    "ctypes_mem_cpp_avg_ms": 127.33,
+    "speedup_mem_vs_cli_wall": 2.02,
+    "speedup_file_vs_cli_wall": 1.58,
+    "abi_version": 2,
+    "global_poses_sample": [
+      [
+        5.018005,
+        0.0
+      ],
+      [
+        8.013542,
+        297.00502
+      ],
+      [
+        10.015448,
+        600.002171
+      ],
+      [
+        0.0,
+        897.011933
+      ]
+    ]
+  },
+  "day5_baseline_vs_p0": {
+    "verify_day5_stdout": "[PASS] Day 5 v2 验收全部通过 | yaml_level=GREEN_OK | yolo11n_seg: err=0.041% | yolo26n_seg: err=0.249% | wafer_dedup_quant=OK | L1_sha=bc890c751b5f",
+    "baseline_summary": {
+      "yolo11n_seg": {
+        "decoder_mode": "standard_nms",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 60,
+        "class_set_match_rate": 1.0,
+        "pt_total_area_um2": 11940552.0,
+        "onnx_total_area_um2": 11992356.0,
+        "total_area_err_pct": 0.4338,
+        "avg_onnx_cpu_ms": 41.23,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3846024.0,
+          "sum_naive_tile_sum_um2": 12025836.0,
+          "naive_overcount_inflation_pct": 212.68,
+          "dedup_vs_gt_err_pct": 3.76,
+          "naive_vs_gt_err_pct": 224.45
+        }
+      },
+      "yolo26n_seg": {
+        "decoder_mode": "nms_free_end2end",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 57,
+        "class_set_match_rate": 0.95,
+        "pt_total_area_um2": 11972772.0,
+        "onnx_total_area_um2": 11698848.0,
+        "total_area_err_pct": 2.2879,
+        "avg_onnx_cpu_ms": 38.57,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3851028.0,
+          "sum_naive_tile_sum_um2": 11734416.0,
+          "naive_overcount_inflation_pct": 204.71,
+          "dedup_vs_gt_err_pct": 3.9,
+          "naive_vs_gt_err_pct": 216.59
+        }
+      }
+    },
+    "p0_summary": {
+      "yolo11n_seg": {
+        "decoder_mode": "standard_nms",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 60,
+        "class_set_match_rate": 1.0,
+        "pt_total_area_um2": 11940552.0,
+        "onnx_total_area_um2": 11931480.0,
+        "total_area_err_pct": 0.076,
+        "avg_onnx_cpu_ms": 44.13,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3849732.0,
+          "sum_naive_tile_sum_um2": 11964960.0,
+          "naive_overcount_inflation_pct": 210.8,
+          "dedup_vs_gt_err_pct": 3.86,
+          "naive_vs_gt_err_pct": 222.81
+        }
+      },
+      "yolo26n_seg": {
+        "decoder_mode": "nms_free_end2end",
+        "defective_tiles_evaluated": 60,
+        "class_set_match_count": 59,
+        "class_set_match_rate": 0.9833,
+        "pt_total_area_um2": 11972772.0,
+        "onnx_total_area_um2": 11973492.0,
+        "total_area_err_pct": 0.006,
+        "avg_onnx_cpu_ms": 40.11,
+        "wafer_level_quant": {
+          "positive_val_wafers": 7,
+          "sum_gt_wafer_area_um2": 3706488.0,
+          "sum_dedup_wafer_area_um2": 3892896.0,
+          "sum_naive_tile_sum_um2": 12002472.0,
+          "naive_overcount_inflation_pct": 208.32,
+          "dedup_vs_gt_err_pct": 5.03,
+          "naive_vs_gt_err_pct": 223.82
+        }
+      }
+    },
+    "baseline_hn_wafers": {
+      "yolo11n_seg": {
+        "wafer_011": {
+          "area_px": 69,
+          "area_um2": 2484.0,
+          "components": 1
+        },
+        "wafer_043": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        }
+      },
+      "yolo26n_seg": {
+        "wafer_011": {
+          "area_px": 70,
+          "area_um2": 2520.0,
+          "components": 1
+        },
+        "wafer_043": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        }
+      }
+    },
+    "p0_hn_wafers": {
+      "yolo11n_seg": {
+        "wafer_011": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        },
+        "wafer_043": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        }
+      },
+      "yolo26n_seg": {
+        "wafer_011": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        },
+        "wafer_043": {
+          "area_px": 0,
+          "area_um2": 0.0,
+          "components": 0
+        }
+      }
+    }
+  },
+  "min_area_sweep": [
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 0,
+      "min_area_um2": 0,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "1/2",
+      "hn_fp_total_px": 63
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 32,
+      "min_area_um2": 1152,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "1/2",
+      "hn_fp_total_px": 63
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 64,
+      "min_area_um2": 2304,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 80,
+      "min_area_um2": 2880,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 100,
+      "min_area_um2": 3600,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 128,
+      "min_area_um2": 4608,
+      "pos_dedup_err_pct": 3.86,
+      "pos_components_vs_gt": "67/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 160,
+      "min_area_um2": 5760,
+      "pos_dedup_err_pct": 3.59,
+      "pos_components_vs_gt": "65/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo11n_seg",
+      "min_area_px": 200,
+      "min_area_um2": 7200,
+      "pos_dedup_err_pct": 3.04,
+      "pos_components_vs_gt": "62/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 0,
+      "min_area_um2": 0,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 32,
+      "min_area_um2": 1152,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 64,
+      "min_area_um2": 2304,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 80,
+      "min_area_um2": 2880,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 100,
+      "min_area_um2": 3600,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 128,
+      "min_area_um2": 4608,
+      "pos_dedup_err_pct": 5.03,
+      "pos_components_vs_gt": "66/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 160,
+      "min_area_um2": 5760,
+      "pos_dedup_err_pct": 4.73,
+      "pos_components_vs_gt": "64/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    },
+    {
+      "model": "yolo26n_seg",
+      "min_area_px": 200,
+      "min_area_um2": 7200,
+      "pos_dedup_err_pct": 4.35,
+      "pos_components_vs_gt": "62/60",
+      "hn_fp_wafers": "0/2",
+      "hn_fp_total_px": 0
+    }
+  ],
+  "end_to_end_wafer_latency": {
+    "model": "yolo26n_seg",
+    "tiles_per_wafer": 9,
+    "stitch_dedup_ms": 1.78,
+    "baseline_cli_plus_cpu_onnx_ms": 631.98,
+    "p0_ctypes_plus_cpu_onnx_opt_ms": 508.23,
+    "cpu_onnx_9tiles_default_ms": 360.84,
+    "cpu_onnx_9tiles_tuned_ms": 372.91,
+    "gpu_batch9_fp32_ms": 176.29,
+    "gpu_batch9_fp16_ms": 84.22,
+    "p0_ctypes_plus_gpu_fp32_total_ms": 311.61,
+    "p0_ctypes_plus_gpu_fp16_total_ms": 219.54
+  },
+  "ssot_verification": {
+    "strict_mismatch_blocked": true,
+    "strict_mismatch_msg": "[SSOT标定熔断] 物理像素步距失配！YOLO pixel_size_um=6.0 um/px != wafer_preprocess.yaml (stepX_um=10.0, stepY_um=10.0)，面积将系统性偏移 0.3600",
+    "exact_match_status": "SSOT_EXACT_MATCH",
+    "override_audit_status": "SSOT_OVERRIDE_WARN"
+  }
+}

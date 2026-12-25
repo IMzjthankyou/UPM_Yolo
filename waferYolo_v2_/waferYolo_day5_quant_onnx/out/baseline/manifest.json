@@ -1,0 +1,179 @@
+{
+  "schema": "waferYolo_day5_manifest_v2",
+  "generated_at": "2026-12-22 23:38:21",
+  "track": "baseline",
+  "config_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day5_quant_onnx\\waferYolo_day5_config.yaml",
+  "upstream_day3_dir": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\baseline",
+  "upstream_day4_dir": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day4_eval\\out\\baseline",
+  "upstream_day2_dir": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day2_tiling\\out\\baseline",
+  "pixel_size_um": 6.0,
+  "preprocess_exe_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_preprocess_v2.5\\build\\wafer_preprocess_cli.exe",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "l1_pixel_sha256": "bc890c751b5f7fb01a1f112868cf3694c75fc908366c9ca94710b2a4b651f91a",
+  "l2_alert_sha256": "d08306579bcf327811b3d6f45decd76559eb90b8bc0d3d218f4513367eae7d8d",
+  "l1_snapshot": {
+    "activeGrayThreshold": 5.0,
+    "autoEstimateOverlap": 0,
+    "backlashOverflowTolerancePx": 0.5,
+    "backlashScanAxis": 0,
+    "bilateralD": 5,
+    "bilateralSigmaColor": 16.0,
+    "bilateralSigmaSpace": 25.0,
+    "coarseMinMatchConfidence": 0.45,
+    "coarseMinPeakMargin": 0.06,
+    "colorMode": 0,
+    "detectMode": 0,
+    "enableBacklashAlign": 1,
+    "enableCoarseFallback": 1,
+    "enableShadingCompensation": 1,
+    "enableSharpen": 1,
+    "enableSnrEqualization": 1,
+    "enableTiltCorrection": 1,
+    "fallbackGainBias": [
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      }
+    ],
+    "fallbackOffsets": [
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      }
+    ],
+    "featherBandWidth": 20,
+    "focalSpotRadiusPx": 2.0,
+    "fullFovMode": 0,
+    "huberDelta": 8.0,
+    "huberMaxIters": 10,
+    "input16BitMaxValue": 65535.0,
+    "maxBacklashPx": 10.0,
+    "maxGain": 2.2,
+    "maxLateralShiftRatio": 0.25,
+    "maxOverlapRatio": 0.48,
+    "maxShadingSlope": 0.35,
+    "maxTiltCorrectDeg": 1.5,
+    "maxTiltFitRmsPx": 0.65,
+    "maxValidGray": 239.0,
+    "minEffectiveShiftPx": 0.05,
+    "minGain": 0.45,
+    "minMatchConfidence": 0.5,
+    "minOverlapRatio": 0.05,
+    "minPeakMargin": 0.08,
+    "minPhaseResponse": 0.05,
+    "minTiltCorrectDeg": 0.08,
+    "minTiltSubBlocks": 3,
+    "minValidGray": 11.0,
+    "minValidPixels": 500,
+    "minValidSubBlocks": 2,
+    "nominalOverlapY": 80,
+    "preserve16BitOutput": 1,
+    "refChannelIdx": 1,
+    "seamGradWeight": 0.35,
+    "seamMidWeight": 0.05,
+    "searchMarginX": 20,
+    "searchMarginY": 15,
+    "shadingMinEffect": 0.015,
+    "shadingMinSpanRatio": 0.35,
+    "snrBilateralColorScale": 2.8,
+    "snrCoarseMaxSigmaColor": 22.0,
+    "snrCoarsenessThreshold": 1.35,
+    "snrFlatGradPercentile": 45.0,
+    "snrMaxPasses": 2,
+    "snrMaxSigmaColor": 28.0,
+    "snrMinExcessSigma": 0.6,
+    "snrToleranceRatio": 0.12,
+    "snrUseRefAsTarget": 1,
+    "stage1ErodeWaferMask": 1,
+    "stage1MaskErodePx": 14,
+    "stage1NumBlocks": 5,
+    "stage2MinActiveRatio": 0.12,
+    "stage2MinBlockWidth": 128,
+    "stage2NumSubBlocks": 7,
+    "stage5TileRows": 512,
+    "stepX_um": 10.0,
+    "stepY_um": 10.0,
+    "topology": 0,
+    "useDemingGainFit": 1,
+    "useGradientForMatch": 1,
+    "useWelch1DBacklash": 1,
+    "usmAmount": 0.8,
+    "usmOvershootMargin": 0.0,
+    "usmThreshold": 2.5
+  },
+  "l2_snapshot": {
+    "blankMeanThreshold": 3.0,
+    "bubbleAlertAreaPx": 400,
+    "enablePhysicalFuses": 1,
+    "enableQualityWarning": 1,
+    "generateDisplayImg": 1,
+    "minChannelSnrFuseDb": 12.0,
+    "saturatedAlertAreaPx": 400,
+    "saturatedAlertGray": 248.0
+  },
+  "model_meta_json": "waferYolo_model_meta.json",
+  "quant_report_csv": "waferYolo_quant_report.csv",
+  "wafer_level_report_csv": "waferYolo_wafer_level_report.csv",
+  "onnx_vs_pt_json": "waferYolo_onnx_vs_pt.json",
+  "parity_summary": {
+    "yolo11n_seg": {
+      "decoder_mode": "standard_nms",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 60,
+      "class_set_match_rate": 1.0,
+      "pt_total_area_um2": 11940552.0,
+      "onnx_total_area_um2": 11992356.0,
+      "total_area_err_pct": 0.4338,
+      "avg_onnx_cpu_ms": 41.23,
+      "wafer_level_quant": {
+        "positive_val_wafers": 7,
+        "sum_gt_wafer_area_um2": 3706488.0,
+        "sum_dedup_wafer_area_um2": 3846024.0,
+        "sum_naive_tile_sum_um2": 12025836.0,
+        "naive_overcount_inflation_pct": 212.68,
+        "dedup_vs_gt_err_pct": 3.76,
+        "naive_vs_gt_err_pct": 224.45
+      }
+    },
+    "yolo26n_seg": {
+      "decoder_mode": "nms_free_end2end",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 57,
+      "class_set_match_rate": 0.95,
+      "pt_total_area_um2": 11972772.0,
+      "onnx_total_area_um2": 11698848.0,
+      "total_area_err_pct": 2.2879,
+      "avg_onnx_cpu_ms": 38.57,
+      "wafer_level_quant": {
+        "positive_val_wafers": 7,
+        "sum_gt_wafer_area_um2": 3706488.0,
+        "sum_dedup_wafer_area_um2": 3851028.0,
+        "sum_naive_tile_sum_um2": 11734416.0,
+        "naive_overcount_inflation_pct": 204.71,
+        "dedup_vs_gt_err_pct": 3.9,
+        "naive_vs_gt_err_pct": 216.59
+      }
+    }
+  }
+}

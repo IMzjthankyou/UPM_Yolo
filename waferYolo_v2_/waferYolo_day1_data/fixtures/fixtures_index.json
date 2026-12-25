@@ -1,0 +1,5 @@
+{
+  "single_fixture": "fixture_01_mixed_raw.png",
+  "four_channel_dir": "sample_4ch",
+  "hybrid_good_4ch_root": "sample_hybrid_good_4ch"
+}

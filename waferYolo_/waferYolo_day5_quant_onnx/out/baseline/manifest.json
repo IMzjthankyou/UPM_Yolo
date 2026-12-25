@@ -1,0 +1,37 @@
+{
+  "schema": "waferYolo_day5_manifest_v1",
+  "generated_at": "2026-12-22 22:39:37",
+  "track": "baseline",
+  "config_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day5_quant_onnx\\waferYolo_day5_config.yaml",
+  "upstream_day3_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day3_train\\out\\baseline",
+  "upstream_day4_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day4_eval\\out\\baseline",
+  "upstream_day2_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day2_tiling\\out\\baseline",
+  "pixel_size_um": 6.0,
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "model_meta_json": "waferYolo_model_meta.json",
+  "quant_report_csv": "waferYolo_quant_report.csv",
+  "onnx_vs_pt_json": "waferYolo_onnx_vs_pt.json",
+  "parity_summary": {
+    "yolo11n_seg": {
+      "decoder_mode": "standard_nms",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 60,
+      "class_set_match_rate": 1.0,
+      "pt_total_area_um2": 10405584.0,
+      "onnx_total_area_um2": 10439964.0,
+      "total_area_err_pct": 0.3304,
+      "avg_onnx_cpu_ms": 44.22
+    },
+    "yolo26n_seg": {
+      "decoder_mode": "nms_free_end2end",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 60,
+      "class_set_match_rate": 1.0,
+      "pt_total_area_um2": 10367280.0,
+      "onnx_total_area_um2": 10387404.0,
+      "total_area_err_pct": 0.1941,
+      "avg_onnx_cpu_ms": 44.88
+    }
+  }
+}

@@ -1,0 +1,120 @@
+%YAML:1.0
+---
+# ============================================================================
+# 先进封装晶圆超声 C 扫预处理流水线配置文件 V2.5 (T01~T08 压测调优 + 熔断门禁版)
+# ============================================================================
+
+# --- 硬件物理参数 ---
+stepX_um: 10.0
+stepY_um: 10.0
+activeGrayThreshold: 5.0
+
+# --- V2.6 通用化场景、多拓扑、16-bit 与伪彩保色配置（默认保持 100% 兼容 V2.5 晶圆产线） ---
+fullFovMode: 0                     # 0=黑底耦合水槽晶圆, 1=满视野矩形基板/IGBT/PCB/复合材料
+topology: 0                        # 0=1xN纵排(默认), 1=Nx1横排, 2=2x2田字格(闭环平差), 3=任意乱序自动拓扑发现
+backlashScanAxis: 0                # 0=X向往复(奇偶行水平错位), 1=Y向往复(奇偶列垂直错位)
+colorMode: 0                       # 0=自动识别(灰度/伪彩保色), 1=强制灰度, 2=伪彩LUT保色, 3=真彩
+preserve16BitOutput: 1             # 输入为 16-bit 原始 C-Scan 时保持 16-bit 无损输出
+input16BitMaxValue: 65535.0        # 16-bit 满量程（标准16位=65535, 12位DAQ=4095, 14位=16383）
+
+# --- Stage 1: 往复弓字形奇偶行锯齿对齐 ---
+enableBacklashAlign: 1
+useWelch1DBacklash: 1              # V2.6: 1D 逐行相干 Welch 互功率谱估移（快4x且物理强制dy=0）
+maxBacklashPx: 10.0
+backlashOverflowTolerancePx: 0.5   # 临界大错位 (+10px) 留 0.5px 亚像素波动容差防误熔断
+stage1ErodeWaferMask: 1            # 内腐蚀剥离外圆/Notch 强斜边防拉偏
+stage1MaskErodePx: 14
+minPhaseResponse: 0.05
+minEffectiveShiftPx: 0.05
+stage1NumBlocks: 5
+
+# --- Stage 1.5 (V2.6): 未知重叠量全局盲搜（Padfield 掩膜 FFT ZNCC） ---
+autoEstimateOverlap: 0             # 1=未知重叠宽度自动盲搜（nominalOverlapY<=0 或 topology=3 时自动触发）
+minOverlapRatio: 0.05
+maxOverlapRatio: 0.48
+maxLateralShiftRatio: 0.25
+
+# --- Stage 2: 相邻通道重叠区多尺度多子块亚像素配准 ---
+nominalOverlapY: 80
+searchMarginX: 20
+searchMarginY: 15
+stage2NumSubBlocks: 7
+stage2MinBlockWidth: 128
+stage2MinActiveRatio: 0.12         # 有效晶圆像素占比过滤 + 窄弦滑窗采样 (稳过 T04 Notch 压缝)
+minMatchConfidence: 0.50
+minPeakMargin: 0.08
+minValidSubBlocks: 2
+useGradientForMatch: 1
+enableCoarseFallback: 1
+coarseMinMatchConfidence: 0.45
+coarseMinPeakMargin: 0.06
+fallbackOffsets:
+  - { dx: 0.0, dy: 0.0 }
+  - { dx: 0.0, dy: 0.0 }
+  - { dx: 0.0, dy: 0.0 }
+
+# --- Stage 2.5: 探头阵列微倾斜刚体旋转纠偏 ---
+enableTiltCorrection: 1
+minTiltCorrectDeg: 0.08
+maxTiltCorrectDeg: 1.50
+maxTiltFitRmsPx: 0.65
+minTiltSubBlocks: 3
+
+# --- Stage 3: Huber-Deming 去偏线性归一化 + 1D 水距斜坡补偿 ---
+refChannelIdx: 1
+minValidGray: 11.0
+maxValidGray: 239.0
+minValidPixels: 500
+minGain: 0.45                      # 支持单路 40%~50% 衰减无截断恢复 (稳过 T05)
+maxGain: 2.20
+useDemingGainFit: 1                # Huber-Deming 误差变量拟合，消除高噪回归稀释
+huberDelta: 8.0
+huberMaxIters: 10
+enableShadingCompensation: 1
+maxShadingSlope: 0.35
+shadingMinSpanRatio: 0.35
+shadingMinEffect: 0.015
+fallbackGainBias:
+  - { gain: 1.0, bias: 0.0 }
+  - { gain: 1.0, bias: 0.0 }
+  - { gain: 1.0, bias: 0.0 }
+  - { gain: 1.0, bias: 0.0 }
+
+# --- Stage 3.5: 双尺度分通道 SNR 估计与自适应噪声均衡 (按 T06 弱空洞保真调优) ---
+enableSnrEqualization: 1
+snrUseRefAsTarget: 1
+snrToleranceRatio: 0.12
+snrMinExcessSigma: 0.60
+snrBilateralColorScale: 2.8
+snrMaxSigmaColor: 28.0             # 严控灰度域上限，保护贴线弱微空洞不被抹平
+snrCoarseMaxSigmaColor: 22.0
+snrCoarsenessThreshold: 1.35
+snrMaxPasses: 2
+snrFlatGradPercentile: 45.0
+
+# --- Stage 4: 局部 ROI 全局网格拼接 ---
+featherBandWidth: 20
+detectMode: 0                      # 0 = HARD_SEAM(中线硬切), 1 = PEAK_MAX(保峰最大), 2 = MIN_ERROR_SEAM(DP最优避缺陷硬缝)
+generateDisplayImg: 1
+seamGradWeight: 0.35               # MIN_ERROR_SEAM 避让强梯度/缺陷边缘权重
+seamMidWeight: 0.05                # MIN_ERROR_SEAM 居中平滑正则权重
+
+# --- Stage 5: 保边去噪与软阈值防过冲 USM 边缘锐化 (按 T06 弱空洞保真调优) ---
+enableSharpen: 1
+bilateralD: 5
+bilateralSigmaColor: 16.0          # 保护 +18~+26 极弱对比度空洞 (对比度降幅 <= 10%)
+bilateralSigmaSpace: 25.0
+focalSpotRadiusPx: 2.0
+usmAmount: 0.8
+usmThreshold: 2.5
+usmOvershootMargin: 0.0
+stage5TileRows: 512
+
+# --- 物理熔断 (2001~2004) 与 质量告警门禁 (3001) ---
+enablePhysicalFuses: 1
+blankMeanThreshold: 3.0
+minChannelSnrFuseDb: 12.0
+enableQualityWarning: 1
+bubbleAlertAreaPx: 400
+saturatedAlertGray: 248.0
+saturatedAlertAreaPx: 400

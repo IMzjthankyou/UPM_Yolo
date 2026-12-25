@@ -1,0 +1,38 @@
+# Day 1 配置：热插拔 C++ 同源预处理 + 合成超声晶圆数据集
+schema_version: waferYolo_day1_v1
+
+# 数据集基础物理参数（换真图时直接修改此处）
+num_images: 48
+image_size: 1280
+pixel_size_um: 6.0
+hard_negative_ratio: 0.25   # 12/48 = 25% 纯硬负样本（严格 >= 20%），配空 .txt
+seed: 20261222
+
+# 三类晶圆超声缺陷固定映射（禁止随意调换编号）
+classes:
+  0: void
+  1: delam
+  2: white_bump
+
+# 热插拔输入源配置（支持 synth / single_file / single_dir / four_channel_dir / public_ut）
+input_source:
+  mode: synth
+  external_path: ""
+
+# C++ v2.5 只读黑盒预处理配置（支持热切换未来新版本 exe 或自定义 YAML）
+preprocess:
+  exe_path: waferYolo_preprocess_v2.5/build/wafer_preprocess_cli.exe
+  yaml_path: waferYolo_preprocess_v2.5/config/wafer_preprocess.yaml
+  opencv_bin_dir: D:/opencv/build/x64/vc16/bin
+
+# 合成样本物理与形态参数（所有真缺陷亮白 + 细黑线沿 50% 过渡带贴合）
+synth:
+  wafer_radius_ratio: 0.445
+  die_pitch_px: 104
+  bump_pitch_px: 18
+  focal_spot_sigma_px: 1.55
+  dark_rim_strength: 24.0     # 真缺陷 50% 过渡带外侧声学相位干涉细黑线强度
+  defects_per_positive_min: 5
+  defects_per_positive_max: 9
+  speckle_sigma_min: 2.2
+  speckle_sigma_max: 4.8

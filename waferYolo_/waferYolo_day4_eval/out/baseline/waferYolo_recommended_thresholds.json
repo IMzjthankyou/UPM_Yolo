@@ -1,0 +1,41 @@
+{
+  "schema": "waferYolo_recommended_thresholds_v1",
+  "generated_at": "2026-12-22 22:33:49",
+  "track": "baseline",
+  "policy_principle": "宁可误杀绝不放过（优先满足三类与总 Recall 硬底线，再优选硬负误杀更低的高置信度档位）",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "models": {
+    "yolo11n_seg": {
+      "recommended_conf": 0.5,
+      "meets_all_hard_gates": true,
+      "total_recall": 1.0,
+      "total_precision": 0.9123,
+      "void_recall": 1.0,
+      "delam_recall": 1.0,
+      "white_bump_recall": 1.0,
+      "total_fp": 15,
+      "total_fn": 0,
+      "hard_neg_fp_boxes": 0,
+      "hard_neg_fp_tiles": 0,
+      "pred_to_gt_ratio": 1.0962,
+      "avg_infer_ms": 21.368,
+      "rationale": "在满足防漏检底线的前提下，conf=0.50 达成最高总 Recall=1.0000 (void=1.0000, delam=1.0000, white_bump=1.0000)，同时硬负误杀=0 框，总 Precision=0.9123。"
+    },
+    "yolo26n_seg": {
+      "recommended_conf": 0.5,
+      "meets_all_hard_gates": true,
+      "total_recall": 1.0,
+      "total_precision": 0.9512,
+      "void_recall": 1.0,
+      "delam_recall": 1.0,
+      "white_bump_recall": 1.0,
+      "total_fp": 8,
+      "total_fn": 0,
+      "hard_neg_fp_boxes": 0,
+      "hard_neg_fp_tiles": 0,
+      "pred_to_gt_ratio": 1.0513,
+      "avg_infer_ms": 23.617,
+      "rationale": "在满足防漏检底线的前提下，conf=0.50 达成最高总 Recall=1.0000 (void=1.0000, delam=1.0000, white_bump=1.0000)，同时硬负误杀=0 框，总 Precision=0.9512。"
+    }
+  }
+}

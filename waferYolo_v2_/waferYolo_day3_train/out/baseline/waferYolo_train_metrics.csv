@@ -1,0 +1,9 @@
+model,head_type,conf,scope,gt,pred,tp,fp,fn,recall,precision,f1,weak_recall,cross_seam_recall,pred_to_gt_ratio,hard_neg_fp_boxes,fp_per_wafer,avg_infer_ms
+yolo11n_seg,Segment,0.15,ALL,183,204,178,26,5,0.9727,0.8725,0.9199,0.907,0.9868,1.1148,2,2.889,22.379
+yolo11n_seg,Segment,0.15,void,82,91,77,14,5,0.939,0.8462,0.8902,,,1.1098,,,
+yolo11n_seg,Segment,0.15,delam,69,76,69,7,0,1.0,0.9079,0.9517,,,1.1014,,,
+yolo11n_seg,Segment,0.15,white_bump,32,37,32,5,0,1.0,0.8649,0.9276,,,1.1562,,,
+yolo26n_seg,Segment26,0.15,ALL,183,204,181,23,2,0.9891,0.8873,0.9354,1.0,0.9737,1.1148,1,2.556,25.226
+yolo26n_seg,Segment26,0.15,void,82,88,80,8,2,0.9756,0.9091,0.9412,,,1.0732,,,
+yolo26n_seg,Segment26,0.15,delam,69,82,69,13,0,1.0,0.8415,0.9139,,,1.1884,,,
+yolo26n_seg,Segment26,0.15,white_bump,32,34,32,2,0,1.0,0.9412,0.9697,,,1.0625,,,

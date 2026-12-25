@@ -1,0 +1,61 @@
+{
+  "exp_track": "exp_smoke",
+  "baseline_summary": {
+    "train_wafer_count": 39,
+    "val_wafer_count": 9,
+    "train": {
+      "tiles": 351,
+      "empty_tiles": 95,
+      "hard_neg_wafer_tiles": 90,
+      "class_counts": {
+        "void": 328,
+        "delam": 254,
+        "white_bump": 210
+      },
+      "weak_instances": 216,
+      "cross_seam_instances": 282
+    },
+    "val": {
+      "tiles": 81,
+      "empty_tiles": 21,
+      "hard_neg_wafer_tiles": 18,
+      "class_counts": {
+        "void": 82,
+        "delam": 69,
+        "white_bump": 32
+      },
+      "weak_instances": 43,
+      "cross_seam_instances": 76
+    },
+    "overlay_count": 16
+  },
+  "exp_summary": {
+    "train_wafer_count": 39,
+    "val_wafer_count": 9,
+    "train": {
+      "tiles": 351,
+      "empty_tiles": 95,
+      "hard_neg_wafer_tiles": 90,
+      "class_counts": {
+        "void": 356,
+        "delam": 265,
+        "white_bump": 244
+      },
+      "weak_instances": 238,
+      "cross_seam_instances": 299
+    },
+    "val": {
+      "tiles": 81,
+      "empty_tiles": 21,
+      "hard_neg_wafer_tiles": 18,
+      "class_counts": {
+        "void": 94,
+        "delam": 75,
+        "white_bump": 38
+      },
+      "weak_instances": 46,
+      "cross_seam_instances": 83
+    },
+    "overlay_count": 16
+  }
+}

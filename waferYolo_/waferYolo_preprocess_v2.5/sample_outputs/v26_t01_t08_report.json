@@ -1,0 +1,272 @@
+[
+  {
+    "case_id": "T01_baseline",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 150.2,
+      "residual_zigzag_px": 0.056,
+      "stage1_shifts": [
+        0.058,
+        0.002,
+        0.051,
+        0.081
+      ],
+      "offset_errs_px": [
+        0.029,
+        0.025,
+        0.027
+      ],
+      "max_offset_err_px": 0.029,
+      "defect_meas": {
+        "bg_meas": 105.0,
+        "peak_meas": 220.0,
+        "fwhm_thr": 162.5,
+        "area_px": 1509,
+        "num_components": 1,
+        "gt_area_px": 1517,
+        "area_err_pct": 0.53
+      },
+      "ch_bg_means": [
+        97.45,
+        97.88,
+        99.08,
+        99.8
+      ],
+      "ch_mean_spread": 2.35,
+      "diag_ch_mean": [
+        98.87,
+        98.77,
+        98.6,
+        98.76
+      ],
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T02_zigzag_max",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 148.2,
+      "residual_zigzag_px": 0.04,
+      "stage1_shifts": [
+        -9.912,
+        -9.973,
+        -9.925,
+        -9.903
+      ],
+      "offset_errs_px": [
+        0.029,
+        0.023,
+        0.027
+      ],
+      "max_offset_err_px": 0.029,
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T03_seam_defect",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 175.6,
+      "offset_errs_px": [
+        0.13,
+        0.09,
+        0.109
+      ],
+      "max_offset_err_px": 0.13,
+      "defect_meas": {
+        "bg_meas": 105.0,
+        "peak_meas": 222.0,
+        "fwhm_thr": 163.5,
+        "area_px": 1783,
+        "num_components": 1,
+        "gt_area_px": 1793,
+        "area_err_pct": 0.56
+      },
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T04_notch_seam",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 178.9,
+      "offset_errs_px": [
+        0.139,
+        0.081,
+        0.145
+      ],
+      "max_offset_err_px": 0.145,
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T05_ch_decay",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 171.1,
+      "offset_errs_px": [
+        0.005,
+        0.03,
+        0.065
+      ],
+      "max_offset_err_px": 0.065,
+      "ch_bg_means": [
+        97.7,
+        97.67,
+        99.02,
+        99.59
+      ],
+      "ch_mean_spread": 1.92,
+      "diag_ch_mean": [
+        98.89,
+        98.64,
+        98.62,
+        98.8
+      ],
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T06_weak_void",
+    "passed": true,
+    "expected": "PASS",
+    "metrics": {
+      "status_code": 0,
+      "status_name": "WAFER_OK",
+      "exit_code": 0,
+      "elapsed_ms": 198.8,
+      "offset_errs_px": [
+        0.085,
+        0.033,
+        0.186
+      ],
+      "max_offset_err_px": 0.186,
+      "weak_voids": [
+        {
+          "name": "weak_void_street_ch0",
+          "near_street": true,
+          "ref_contrast": 23.1,
+          "raw_contrast": 25.25,
+          "meas_contrast": 24.37,
+          "drop_vs_raw_pct": 3.48,
+          "drop_vs_gt_pct": -5.49
+        },
+        {
+          "name": "weak_void_interior_ch1",
+          "near_street": false,
+          "ref_contrast": 21.18,
+          "raw_contrast": 20.86,
+          "meas_contrast": 20.49,
+          "drop_vs_raw_pct": 1.76,
+          "drop_vs_gt_pct": 3.24
+        },
+        {
+          "name": "weak_void_street_ch2",
+          "near_street": true,
+          "ref_contrast": 23.1,
+          "raw_contrast": 26.27,
+          "meas_contrast": 25.82,
+          "drop_vs_raw_pct": 1.71,
+          "drop_vs_gt_pct": -11.75
+        },
+        {
+          "name": "weak_void_interior_ch3",
+          "near_street": false,
+          "ref_contrast": 24.98,
+          "raw_contrast": 20.58,
+          "meas_contrast": 20.93,
+          "drop_vs_raw_pct": -1.68,
+          "drop_vs_gt_pct": 16.24
+        }
+      ],
+      "max_contrast_drop_pct": 3.48,
+      "mean_contrast_drop_raw_pct": 1.32,
+      "mean_contrast_drop_gt_pct": 0.56,
+      "quality_warning": false,
+      "bubble_area_px": 0,
+      "saturated_area_px": 0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T07_bubble_spot",
+    "passed": true,
+    "expected": "WARN",
+    "metrics": {
+      "status_code": 3001,
+      "status_name": "WARN_NEED_REVIEW",
+      "exit_code": 0,
+      "elapsed_ms": 171.9,
+      "offset_errs_px": [
+        0.059,
+        0.024,
+        0.051
+      ],
+      "max_offset_err_px": 0.059,
+      "quality_warning": true,
+      "bubble_area_px": 12711,
+      "saturated_area_px": 4188
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T08_must_reject_blank",
+    "passed": true,
+    "expected": "REJECT(2001)",
+    "metrics": {
+      "status_code": 2001,
+      "status_name": "ERR_EMPTY_OR_SATURATED",
+      "exit_code": 2001,
+      "elapsed_ms": 11.0
+    },
+    "failures": []
+  },
+  {
+    "case_id": "T08_must_reject_zigzag",
+    "passed": true,
+    "expected": "REJECT(2002)",
+    "metrics": {
+      "status_code": 2002,
+      "status_name": "ERR_ROW_ALIGN_OVERFLOW",
+      "exit_code": 2002,
+      "elapsed_ms": 40.1
+    },
+    "failures": []
+  }
+]

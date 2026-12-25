@@ -1,0 +1,7 @@
+model,head_type,conf,total_gt,total_pred,pred_to_gt_ratio,total_tp,total_fp,total_fn,total_recall,total_precision,total_f1,void_recall,delam_recall,white_bump_recall,hard_neg_fp_boxes,hard_neg_fp_tiles,mean_pred_conf,avg_infer_ms
+yolo26n_seg,Segment26,0.05,156,177,1.1346,156,21,0,1.0,0.8814,0.937,1.0,1.0,1.0,0,0,0.83649,24.66
+yolo26n_seg,Segment26,0.10,156,175,1.1218,156,19,0,1.0,0.8914,0.9426,1.0,1.0,1.0,0,0,0.84536,24.006
+yolo26n_seg,Segment26,0.15,156,175,1.1218,156,19,0,1.0,0.8914,0.9426,1.0,1.0,1.0,0,0,0.84536,24.186
+yolo26n_seg,Segment26,0.25,156,169,1.0833,156,13,0,1.0,0.9231,0.96,1.0,1.0,1.0,0,0,0.86852,23.714
+yolo26n_seg,Segment26,0.35,156,168,1.0769,156,12,0,1.0,0.9286,0.963,1.0,1.0,1.0,0,0,0.87182,23.871
+yolo26n_seg,Segment26,0.50,156,164,1.0513,156,8,0,1.0,0.9512,0.975,1.0,1.0,1.0,0,0,0.8825,23.363

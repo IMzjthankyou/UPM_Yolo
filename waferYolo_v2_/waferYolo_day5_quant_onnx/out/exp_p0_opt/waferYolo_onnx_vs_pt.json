@@ -1,0 +1,48 @@
+{
+  "schema": "waferYolo_onnx_vs_pt_v2",
+  "generated_at": "2026-12-24 14:26:27",
+  "pixel_size_um": 6.0,
+  "conf": 0.15,
+  "l1_pixel_sha256": "bc890c751b5f7fb01a1f112868cf3694c75fc908366c9ca94710b2a4b651f91a",
+  "l2_alert_sha256": "d08306579bcf327811b3d6f45decd76559eb90b8bc0d3d218f4513367eae7d8d",
+  "summary": {
+    "yolo11n_seg": {
+      "decoder_mode": "standard_nms",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 60,
+      "class_set_match_rate": 1.0,
+      "pt_total_area_um2": 11940552.0,
+      "onnx_total_area_um2": 11931480.0,
+      "total_area_err_pct": 0.076,
+      "avg_onnx_cpu_ms": 44.13,
+      "wafer_level_quant": {
+        "positive_val_wafers": 7,
+        "sum_gt_wafer_area_um2": 3706488.0,
+        "sum_dedup_wafer_area_um2": 3849732.0,
+        "sum_naive_tile_sum_um2": 11964960.0,
+        "naive_overcount_inflation_pct": 210.8,
+        "dedup_vs_gt_err_pct": 3.86,
+        "naive_vs_gt_err_pct": 222.81
+      }
+    },
+    "yolo26n_seg": {
+      "decoder_mode": "nms_free_end2end",
+      "defective_tiles_evaluated": 60,
+      "class_set_match_count": 59,
+      "class_set_match_rate": 0.9833,
+      "pt_total_area_um2": 11972772.0,
+      "onnx_total_area_um2": 11973492.0,
+      "total_area_err_pct": 0.006,
+      "avg_onnx_cpu_ms": 40.11,
+      "wafer_level_quant": {
+        "positive_val_wafers": 7,
+        "sum_gt_wafer_area_um2": 3706488.0,
+        "sum_dedup_wafer_area_um2": 3892896.0,
+        "sum_naive_tile_sum_um2": 12002472.0,
+        "naive_overcount_inflation_pct": 208.32,
+        "dedup_vs_gt_err_pct": 5.03,
+        "naive_vs_gt_err_pct": 223.82
+      }
+    }
+  }
+}

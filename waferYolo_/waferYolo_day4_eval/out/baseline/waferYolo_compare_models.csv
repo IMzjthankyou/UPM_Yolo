@@ -1,0 +1,3 @@
+model,head_type,nms_mode,recommended_conf,recall_at_015,precision_at_015,fp_at_015,fn_at_015,hard_neg_fp_at_015,recall_at_rec,precision_at_rec,fp_at_rec,fn_at_rec,hard_neg_fp_at_rec,avg_infer_ms,fps
+yolo11n_seg,Segment,Standard NMS,0.50,1.0,0.8764,22,0,0,1.0,0.9123,15,0,0,20.892,47.87
+yolo26n_seg,Segment26,NMS-free (end2end),0.50,1.0,0.8914,19,0,0,1.0,0.9512,8,0,0,23.45,42.64

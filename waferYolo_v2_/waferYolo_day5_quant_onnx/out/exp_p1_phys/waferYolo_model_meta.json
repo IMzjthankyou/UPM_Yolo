@@ -1,0 +1,242 @@
+{
+  "schema": "waferYolo_model_meta_v2",
+  "generated_at": "2026-12-24 16:52:03",
+  "track": "exp_p1_phys",
+  "pixel_size_um": 6.0,
+  "imgsz": 640,
+  "default_conf": 0.15,
+  "default_iou_nms": 0.7,
+  "classes": {
+    "0": "void",
+    "1": "delam",
+    "2": "white_bump"
+  },
+  "preprocess_exe_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_preprocess_v2.5\\build\\wafer_preprocess_cli.exe",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "l1_pixel_sha256": "bc890c751b5f7fb01a1f112868cf3694c75fc908366c9ca94710b2a4b651f91a",
+  "l2_alert_sha256": "d08306579bcf327811b3d6f45decd76559eb90b8bc0d3d218f4513367eae7d8d",
+  "l1_snapshot": {
+    "activeGrayThreshold": 5.0,
+    "autoEstimateOverlap": 0,
+    "backlashOverflowTolerancePx": 0.5,
+    "backlashScanAxis": 0,
+    "bilateralD": 5,
+    "bilateralSigmaColor": 16.0,
+    "bilateralSigmaSpace": 25.0,
+    "coarseMinMatchConfidence": 0.45,
+    "coarseMinPeakMargin": 0.06,
+    "colorMode": 0,
+    "detectMode": 0,
+    "enableBacklashAlign": 1,
+    "enableCoarseFallback": 1,
+    "enableShadingCompensation": 1,
+    "enableSharpen": 1,
+    "enableSnrEqualization": 1,
+    "enableTiltCorrection": 1,
+    "fallbackGainBias": [
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      },
+      {
+        "gain": 1.0,
+        "bias": 0.0
+      }
+    ],
+    "fallbackOffsets": [
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      {
+        "dx": 0.0,
+        "dy": 0.0
+      }
+    ],
+    "featherBandWidth": 20,
+    "focalSpotRadiusPx": 2.0,
+    "fullFovMode": 0,
+    "huberDelta": 8.0,
+    "huberMaxIters": 10,
+    "input16BitMaxValue": 65535.0,
+    "maxBacklashPx": 10.0,
+    "maxGain": 2.2,
+    "maxLateralShiftRatio": 0.25,
+    "maxOverlapRatio": 0.48,
+    "maxShadingSlope": 0.35,
+    "maxTiltCorrectDeg": 1.5,
+    "maxTiltFitRmsPx": 0.65,
+    "maxValidGray": 239.0,
+    "minEffectiveShiftPx": 0.05,
+    "minGain": 0.45,
+    "minMatchConfidence": 0.5,
+    "minOverlapRatio": 0.05,
+    "minPeakMargin": 0.08,
+    "minPhaseResponse": 0.05,
+    "minTiltCorrectDeg": 0.08,
+    "minTiltSubBlocks": 3,
+    "minValidGray": 11.0,
+    "minValidPixels": 500,
+    "minValidSubBlocks": 2,
+    "nominalOverlapY": 80,
+    "preserve16BitOutput": 1,
+    "refChannelIdx": 1,
+    "seamGradWeight": 0.35,
+    "seamMidWeight": 0.05,
+    "searchMarginX": 20,
+    "searchMarginY": 15,
+    "shadingMinEffect": 0.015,
+    "shadingMinSpanRatio": 0.35,
+    "snrBilateralColorScale": 2.8,
+    "snrCoarseMaxSigmaColor": 22.0,
+    "snrCoarsenessThreshold": 1.35,
+    "snrFlatGradPercentile": 45.0,
+    "snrMaxPasses": 2,
+    "snrMaxSigmaColor": 28.0,
+    "snrMinExcessSigma": 0.6,
+    "snrToleranceRatio": 0.12,
+    "snrUseRefAsTarget": 1,
+    "stage1ErodeWaferMask": 1,
+    "stage1MaskErodePx": 14,
+    "stage1NumBlocks": 5,
+    "stage2MinActiveRatio": 0.12,
+    "stage2MinBlockWidth": 128,
+    "stage2NumSubBlocks": 7,
+    "stage5TileRows": 512,
+    "stepX_um": 10.0,
+    "stepY_um": 10.0,
+    "topology": 0,
+    "useDemingGainFit": 1,
+    "useGradientForMatch": 1,
+    "useWelch1DBacklash": 1,
+    "usmAmount": 0.8,
+    "usmOvershootMargin": 0.0,
+    "usmThreshold": 2.5
+  },
+  "l2_snapshot": {
+    "blankMeanThreshold": 3.0,
+    "bubbleAlertAreaPx": 400,
+    "enablePhysicalFuses": 1,
+    "enableQualityWarning": 1,
+    "generateDisplayImg": 1,
+    "minChannelSnrFuseDb": 12.0,
+    "saturatedAlertAreaPx": 400,
+    "saturatedAlertGray": 248.0
+  },
+  "baseline_input_stats": {
+    "active_gray_mean": 95.88,
+    "active_gray_mean_std_across_tiles": 2.74,
+    "active_gray_std_median": 24.799,
+    "sample_tile_count": 81
+  },
+  "models": {
+    "yolo11n_seg": {
+      "model_key": "yolo11n_seg",
+      "source_pt_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo11n_seg\\best.pt",
+      "source_pt_sha256": "8172956e674eef18999f7702194b5e13954bcbbc5829f062af0d8c2e7f7b455c",
+      "onnx_relpath": "yolo11n_seg/best.onnx",
+      "onnx_sha256": "377f7c5768ea11b3a6f56fb9bc6dcbc8b062b6369fb1d1253a7f23d3d95d237c",
+      "onnx_size_bytes": 11644087,
+      "inputs": [
+        {
+          "name": "images",
+          "shape": [
+            1,
+            3,
+            640,
+            640
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output0",
+          "shape": [
+            1,
+            39,
+            8400
+          ],
+          "type": "tensor(float)"
+        },
+        {
+          "name": "output1",
+          "shape": [
+            1,
+            32,
+            160,
+            160
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "decoder_mode": "standard_nms",
+      "yolo26_nms_aligned": false
+    },
+    "yolo26n_seg": {
+      "model_key": "yolo26n_seg",
+      "source_pt_path": "E:\\UPM_Yolo\\waferYolo_v2_\\waferYolo_day3_train\\out\\exp_p1_phys\\yolo26n_seg\\best.pt",
+      "source_pt_sha256": "9bf6c03f6086ae84e145078f3212c91eb4edfd9a46e6d49df0f78ca71bdd4d65",
+      "onnx_relpath": "yolo26n_seg/best.onnx",
+      "onnx_sha256": "674f0367ee1f8c1eb1c1a4566a7f35f1738bc2c0e94680edca110293e8318275",
+      "onnx_size_bytes": 11253578,
+      "inputs": [
+        {
+          "name": "images",
+          "shape": [
+            1,
+            3,
+            640,
+            640
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output0",
+          "shape": [
+            1,
+            1000,
+            38
+          ],
+          "type": "tensor(float)"
+        },
+        {
+          "name": "output1",
+          "shape": [
+            1,
+            32,
+            160,
+            160
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "decoder_mode": "nms_free_end2end",
+      "yolo26_nms_aligned": true
+    }
+  },
+  "pixel_size_ssot": {
+    "status": "SSOT_OVERRIDE_WARN",
+    "yolo_pixel_size_um": 6.0,
+    "yaml_step_x_um": 10.0,
+    "yaml_step_y_um": 10.0,
+    "area_scale_ratio_vs_yaml": 0.36,
+    "allow_override": true,
+    "override_reason": "P1_phys_dr_synth_6um_over_default_10um_yaml"
+  }
+}

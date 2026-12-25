@@ -1,0 +1,178 @@
+{
+  "schema": "waferYolo_day3_manifest_v1",
+  "generated_at": "2026-12-22 22:32:25",
+  "track": "baseline",
+  "config_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day3_train\\waferYolo_day3_config.yaml",
+  "upstream_day2_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day2_tiling\\out\\baseline",
+  "pixel_size_um": 6.0,
+  "preprocess_exe_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\build\\wafer_preprocess_cli.exe",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "locked_augmentations": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "perspective": 0.0
+  },
+  "preprocess_perturbation": {
+    "enabled": true,
+    "prob": 0.5,
+    "blur_sigma_range": [
+      0.35,
+      0.85
+    ],
+    "usm_amount_range": [
+      0.15,
+      0.4
+    ],
+    "gain_range": [
+      0.94,
+      1.06
+    ],
+    "bias_range": [
+      -0.02,
+      0.02
+    ]
+  },
+  "public_pretrain_status": "disabled",
+  "metrics_csv_relpath": "waferYolo_train_metrics.csv",
+  "models": {
+    "yolo11n_seg": {
+      "model_key": "yolo11n_seg",
+      "init_weights": "E:\\UPM_Yolo\\waferYolo_\\weights\\yolo11n-seg.pt",
+      "best_pt_relpath": "yolo11n_seg/best.pt",
+      "best_pt_sha256": "7f2c2086b51c82848a0f410d0d0ce2c3d024b13bf20d017cf62ccc3c61e37385",
+      "train_elapsed_sec": 525.77,
+      "epochs": 40,
+      "perturbation_stats": {
+        "batches_seen": 1760,
+        "images_perturbed": 7000
+      }
+    },
+    "yolo26n_seg": {
+      "model_key": "yolo26n_seg",
+      "init_weights": "E:\\UPM_Yolo\\waferYolo_\\weights\\yolo26n-seg.pt",
+      "best_pt_relpath": "yolo26n_seg/best.pt",
+      "best_pt_sha256": "b1f5ce1fcc1cb43e5b2b7aa4212d539c724ce8b4867f5ba8597400b99c5ac4d9",
+      "train_elapsed_sec": 605.41,
+      "epochs": 40,
+      "perturbation_stats": {
+        "batches_seen": 1760,
+        "images_perturbed": 7031
+      }
+    }
+  },
+  "val_eval_at_015": {
+    "yolo11n_seg": {
+      "weights_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day3_train\\out\\baseline\\yolo11n_seg\\best.pt",
+      "head_type": "Segment",
+      "conf": 0.15,
+      "iou_match": 0.45,
+      "val_tile_count": 81,
+      "hard_neg_empty_tiles": 21,
+      "hard_neg_fp_tiles": 0,
+      "hard_neg_fp_boxes": 0,
+      "total_gt": 156,
+      "total_pred": 178,
+      "pred_to_gt_ratio": 1.141,
+      "total_tp": 156,
+      "total_fp": 22,
+      "total_fn": 0,
+      "total_recall": 1.0,
+      "total_precision": 0.8764,
+      "total_f1": 0.9341,
+      "avg_infer_ms": 21.785,
+      "per_class": {
+        "void": {
+          "class_id": 0,
+          "gt": 50,
+          "pred": 55,
+          "tp": 50,
+          "fp": 5,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.9091,
+          "f1": 0.9524
+        },
+        "delam": {
+          "class_id": 1,
+          "gt": 50,
+          "pred": 65,
+          "tp": 50,
+          "fp": 15,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.7692,
+          "f1": 0.8695
+        },
+        "white_bump": {
+          "class_id": 2,
+          "gt": 56,
+          "pred": 58,
+          "tp": 56,
+          "fp": 2,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.9655,
+          "f1": 0.9824
+        }
+      },
+      "details": []
+    },
+    "yolo26n_seg": {
+      "weights_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day3_train\\out\\baseline\\yolo26n_seg\\best.pt",
+      "head_type": "Segment26",
+      "conf": 0.15,
+      "iou_match": 0.45,
+      "val_tile_count": 81,
+      "hard_neg_empty_tiles": 21,
+      "hard_neg_fp_tiles": 0,
+      "hard_neg_fp_boxes": 0,
+      "total_gt": 156,
+      "total_pred": 175,
+      "pred_to_gt_ratio": 1.1218,
+      "total_tp": 156,
+      "total_fp": 19,
+      "total_fn": 0,
+      "total_recall": 1.0,
+      "total_precision": 0.8914,
+      "total_f1": 0.9426,
+      "avg_infer_ms": 24.049,
+      "per_class": {
+        "void": {
+          "class_id": 0,
+          "gt": 50,
+          "pred": 52,
+          "tp": 50,
+          "fp": 2,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.9615,
+          "f1": 0.9804
+        },
+        "delam": {
+          "class_id": 1,
+          "gt": 50,
+          "pred": 65,
+          "tp": 50,
+          "fp": 15,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.7692,
+          "f1": 0.8695
+        },
+        "white_bump": {
+          "class_id": 2,
+          "gt": 56,
+          "pred": 58,
+          "tp": 56,
+          "fp": 2,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.9655,
+          "f1": 0.9824
+        }
+      },
+      "details": []
+    }
+  }
+}

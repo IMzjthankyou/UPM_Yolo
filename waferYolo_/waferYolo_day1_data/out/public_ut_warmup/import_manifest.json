@@ -1,0 +1,15 @@
+{
+  "schema": "waferYolo_public_ut_import_v1",
+  "timestamp": "2026-12-22 22:08:28",
+  "dataset": "tsam400",
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "status": "skipped_offline_or_no_local_dir",
+  "imported_count": 0,
+  "items": [],
+  "dataset_info": {
+    "title": "TSAM-400 Scanning Acoustic Microscopy Dataset",
+    "probe_url": "https://zenodo.org/",
+    "note": "扫描声学显微镜 (SAM) 电子封装缺陷数据集，最接近先进封装晶圆 C-SAM 域。"
+  }
+}

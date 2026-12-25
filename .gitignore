@@ -1,0 +1,40 @@
+﻿# ===== Python 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== C++ / CMake 构建产物 =====
+build/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+
+# ===== 数据集与导出图片（体积大，不入库） =====
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.webp
+
+# ===== 训练/推理运行缓存 =====
+*.cache
+runs/
+*.log
+
+# ===== 编辑器与系统文件 =====
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

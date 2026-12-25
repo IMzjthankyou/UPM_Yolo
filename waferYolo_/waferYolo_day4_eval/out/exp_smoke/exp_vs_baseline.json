@@ -1,0 +1,55 @@
+{
+  "exp_track": "exp_smoke",
+  "baseline_error_book": {
+    "yolo11n_seg": {
+      "fn_dir_relpath": "error_book/yolo11n_seg/FN",
+      "fp_dir_relpath": "error_book/yolo11n_seg/FP",
+      "fn_archived_files": 4,
+      "fp_archived_files": 12,
+      "fn_at_recommended_conf": 0,
+      "fp_at_recommended_conf": 15,
+      "fn_source_conf_used": 0.5,
+      "fp_source_conf_used": 0.5
+    },
+    "yolo26n_seg": {
+      "fn_dir_relpath": "error_book/yolo26n_seg/FN",
+      "fp_dir_relpath": "error_book/yolo26n_seg/FP",
+      "fn_archived_files": 4,
+      "fp_archived_files": 8,
+      "fn_at_recommended_conf": 0,
+      "fp_at_recommended_conf": 8,
+      "fn_source_conf_used": 0.5,
+      "fp_source_conf_used": 0.5
+    }
+  },
+  "exp_error_book": {
+    "yolo26n_seg": {
+      "fn_dir_relpath": "error_book/yolo26n_seg/FN",
+      "fp_dir_relpath": "error_book/yolo26n_seg/FP",
+      "fn_archived_files": 4,
+      "fp_archived_files": 8,
+      "fn_at_recommended_conf": 0,
+      "fp_at_recommended_conf": 8,
+      "fn_source_conf_used": 0.5,
+      "fp_source_conf_used": 0.5
+    }
+  },
+  "exp_recommended": {
+    "yolo26n_seg": {
+      "recommended_conf": 0.5,
+      "meets_all_hard_gates": true,
+      "total_recall": 1.0,
+      "total_precision": 0.9512,
+      "void_recall": 1.0,
+      "delam_recall": 1.0,
+      "white_bump_recall": 1.0,
+      "total_fp": 8,
+      "total_fn": 0,
+      "hard_neg_fp_boxes": 0,
+      "hard_neg_fp_tiles": 0,
+      "pred_to_gt_ratio": 1.0513,
+      "avg_infer_ms": 23.363,
+      "rationale": "在满足防漏检底线的前提下，conf=0.50 达成最高总 Recall=1.0000 (void=1.0000, delam=1.0000, white_bump=1.0000)，同时硬负误杀=0 框，总 Precision=0.9512。"
+    }
+  }
+}

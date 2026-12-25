@@ -1,0 +1,88 @@
+{
+  "schema": "waferYolo_triage_policy_v2",
+  "generated_at": "2026-12-22 23:37:56",
+  "track": "baseline",
+  "description": "三区置信路由策略：PASS(<t_low 自动放行) / REVIEW([t_low, t_high) 人工复判与主动学习回流) / REJECT(>=t_high 自动拦截)",
+  "t_low": 0.15,
+  "t_high": 0.5,
+  "models": {
+    "yolo11n_seg": {
+      "t_low": 0.15,
+      "t_high": 0.5,
+      "tile_level": {
+        "total_tiles": 81,
+        "counts": {
+          "PASS": 19,
+          "REVIEW": 1,
+          "REJECT": 61
+        },
+        "ratios_pct": {
+          "PASS": 23.46,
+          "REVIEW": 1.23,
+          "REJECT": 75.31
+        },
+        "pass_escape_tiles": 0,
+        "reject_false_alarm_tiles": 1,
+        "review_true_defect_tiles": 0,
+        "review_false_alarm_tiles": 1,
+        "human_review_workload_pct": 1.23,
+        "sample_review_tile_ids": [
+          "wafer_011_r1c2_x642_y512"
+        ]
+      },
+      "wafer_level": {
+        "total_wafers": 9,
+        "counts": {
+          "PASS": 1,
+          "REVIEW": 1,
+          "REJECT": 7
+        },
+        "ratios_pct": {
+          "PASS": 11.11,
+          "REVIEW": 11.11,
+          "REJECT": 77.78
+        },
+        "wafer_pass_escapes": 0,
+        "wafer_reject_overkills": 0
+      }
+    },
+    "yolo26n_seg": {
+      "t_low": 0.15,
+      "t_high": 0.5,
+      "tile_level": {
+        "total_tiles": 81,
+        "counts": {
+          "PASS": 20,
+          "REVIEW": 0,
+          "REJECT": 61
+        },
+        "ratios_pct": {
+          "PASS": 24.69,
+          "REVIEW": 0.0,
+          "REJECT": 75.31
+        },
+        "pass_escape_tiles": 0,
+        "reject_false_alarm_tiles": 1,
+        "review_true_defect_tiles": 0,
+        "review_false_alarm_tiles": 0,
+        "human_review_workload_pct": 0.0,
+        "sample_review_tile_ids": []
+      },
+      "wafer_level": {
+        "total_wafers": 9,
+        "counts": {
+          "PASS": 2,
+          "REVIEW": 0,
+          "REJECT": 7
+        },
+        "ratios_pct": {
+          "PASS": 22.22,
+          "REVIEW": 0.0,
+          "REJECT": 77.78
+        },
+        "wafer_pass_escapes": 0,
+        "wafer_reject_overkills": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+# Day 3 v2 配置：4 路高难考卷双模型 40 epochs 实训 + 强化域漂移抗扰增强
+schema_version: waferYolo_day3_v2
+
+upstream_dir: waferYolo_day2_tiling/out/baseline
+
+models:
+  yolo11n_seg:
+    weights: weights/yolo11n-seg.pt
+    arch_note: "YOLO11n-Seg 常规多候选头（推理需 NMS）"
+  yolo26n_seg:
+    weights: weights/yolo26n-seg.pt
+    arch_note: "YOLO26n-Seg Segment26 端到端免 NMS 头（one-to-one）"
+
+# 完整 40 epochs GPU 实训，不缩水；严格锁定 hsv_h=0.0, hsv_s=0.0, perspective=0.0
+train:
+  imgsz: 640
+  epochs: 40
+  batch: 8
+  device: "0"
+  workers: 0
+  seed: 20261222
+  patience: 25
+  amp: true
+  cache: false
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.16
+  perspective: 0.0
+  degrees: 15.0
+  translate: 0.10
+  scale: 0.30
+  shear: 0.0
+  flipud: 0.5
+  fliplr: 0.5
+  mosaic: 0.5
+  close_mosaic: 10
+  mixup: 0.0
+  copy_paste: 0.0
+
+# v2 强化训练端抗扰：覆盖真实 4 路换探头/换水温/弱对比度漂移（仅训练期生效，val 严格零扰动）
+preprocess_perturbation:
+  enabled: true
+  prob: 0.60
+  blur_sigma_range: [0.35, 1.20]
+  usm_amount_range: [0.15, 0.55]
+  gain_range: [0.88, 1.12]
+  bias_range: [-0.04, 0.04]
+  extra_noise_sigma_range: [0.0, 0.018]
+
+# 4 路高难含弱缺陷考卷的固定验收门限（conf=0.15）
+eval:
+  conf: 0.15
+  iou_match: 0.45
+  min_total_recall: 0.88
+  min_class_recall:
+    void: 0.80
+    delam: 0.88
+    white_bump: 0.88
+  max_pred_to_gt_ratio: 3.0

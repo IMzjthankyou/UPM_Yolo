@@ -1,0 +1,48 @@
+{
+  "schema": "waferYolo_day4_manifest_v1",
+  "generated_at": "2026-12-22 22:33:49",
+  "track": "baseline",
+  "config_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day4_eval\\waferYolo_day4_config.yaml",
+  "upstream_day3_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day3_train\\out\\baseline",
+  "upstream_day2_dir": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_day2_tiling\\out\\baseline",
+  "pixel_size_um": 6.0,
+  "preprocess_yaml_path": "E:\\UPM_Yolo\\waferYolo_\\waferYolo_preprocess_v2.5\\config\\wafer_preprocess.yaml",
+  "preprocess_yaml_sha256": "38aa5f55722c994ba30fe9638911c019b1794cf476e766b69505d195944f63f6",
+  "conf_thresholds": [
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.35,
+    0.5
+  ],
+  "models_evaluated": [
+    "yolo11n_seg",
+    "yolo26n_seg"
+  ],
+  "threshold_sweep_csv": "waferYolo_threshold_sweep.csv",
+  "compare_models_csv": "waferYolo_compare_models.csv",
+  "recommended_thresholds_json": "waferYolo_recommended_thresholds.json",
+  "error_book": {
+    "yolo11n_seg": {
+      "fn_dir_relpath": "error_book/yolo11n_seg/FN",
+      "fp_dir_relpath": "error_book/yolo11n_seg/FP",
+      "fn_archived_files": 4,
+      "fp_archived_files": 12,
+      "fn_at_recommended_conf": 0,
+      "fp_at_recommended_conf": 15,
+      "fn_source_conf_used": 0.5,
+      "fp_source_conf_used": 0.5
+    },
+    "yolo26n_seg": {
+      "fn_dir_relpath": "error_book/yolo26n_seg/FN",
+      "fp_dir_relpath": "error_book/yolo26n_seg/FP",
+      "fn_archived_files": 4,
+      "fp_archived_files": 8,
+      "fn_at_recommended_conf": 0,
+      "fp_at_recommended_conf": 8,
+      "fn_source_conf_used": 0.5,
+      "fp_source_conf_used": 0.5
+    }
+  }
+}

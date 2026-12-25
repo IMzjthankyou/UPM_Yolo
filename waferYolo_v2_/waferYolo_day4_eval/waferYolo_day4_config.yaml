@@ -1,0 +1,26 @@
+# Day 4 v2 配置：6 档扫参 + 弱缺陷/跨缝拆分 + 三区置信路由 (PASS / REVIEW / REJECT)
+schema_version: waferYolo_day4_v2
+
+upstream_dir: waferYolo_day3_train/out/baseline
+
+conf_thresholds: [0.05, 0.10, 0.15, 0.25, 0.35, 0.50]
+iou_match: 0.45
+imgsz: 640
+max_error_images_per_bucket: 24
+
+# 推荐阈值筛选底线（4 路高难含弱缺陷考卷）
+recommend_policy:
+  min_total_recall: 0.88
+  min_delam_recall: 0.88
+  min_white_bump_recall: 0.88
+  min_void_recall: 0.80
+  max_pred_to_gt_ratio: 3.0
+
+# 三区置信路由（缓解产线“告警疲劳”与“零逃逸”矛盾）
+# - max_conf < t_low            -> PASS   (自动放行)
+# - t_low <= max_conf < t_high  -> REVIEW (灰区转人工复判 + 自动入队 Active Learning)
+# - max_conf >= t_high          -> REJECT (自动拦截判不良)
+triage_policy:
+  t_low: 0.15
+  t_high: 0.50
+  max_review_ratio_budget: 0.35

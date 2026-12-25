@@ -1,0 +1,8 @@
+path: E:\UPM_Yolo\waferYolo_v2_\waferYolo_day2_tiling\out\exp_p1_ood_stress
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: void
+  1: delam
+  2: white_bump

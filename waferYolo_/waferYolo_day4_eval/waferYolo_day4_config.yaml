@@ -1,0 +1,21 @@
+# Day 4 配置：防漏检 6 档阈值扫描 + FN/FP 错题本 + 双模型横评
+schema_version: waferYolo_day4_v1
+
+# 默认上游 Day 3 训练输出目录（支持 --upstream 切换为实验轨）
+upstream_dir: waferYolo_day3_train/out/baseline
+
+# 6 档置信度扫描范围（0.05 ~ 0.50）
+conf_thresholds: [0.05, 0.10, 0.15, 0.25, 0.35, 0.50]
+
+# 评测与画框参数
+iou_match: 0.45
+imgsz: 640
+max_error_images_per_bucket: 24
+
+# 推荐阈值筛选硬底线（「宁可误杀绝不放过」）
+recommend_policy:
+  min_total_recall: 0.90
+  min_delam_recall: 0.90
+  min_white_bump_recall: 0.90
+  min_void_recall: 0.85
+  max_pred_to_gt_ratio: 3.0

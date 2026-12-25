@@ -1,0 +1,61 @@
+# Day 3 配置：双模型（YOLO11n-Seg & YOLO26n-Seg）GPU 隔离训练与轻度预处理抗扰
+schema_version: waferYolo_day3_v1
+
+# 默认上游切块目录（支持 --upstream 切换至 Day 2 实验轨）
+upstream_dir: waferYolo_day2_tiling/out/baseline
+
+# 预训练权重路径（双模型分目录独立训练，严禁复制冒充）
+models:
+  yolo11n_seg:
+    weights: weights/yolo11n-seg.pt
+    arch_note: "YOLO11n-Seg 常规多候选头（推理需 NMS 去重框）"
+  yolo26n_seg:
+    weights: weights/yolo26n-seg.pt
+    arch_note: "YOLO26n-Seg Segment26 端到端免 NMS 头（one-to-one 直接输出）"
+
+# 训练超参（适配 6 GB 显存，单通道超声灰度专属物理约束）
+train:
+  imgsz: 640
+  epochs: 40
+  batch: 8
+  device: "0"
+  workers: 0
+  seed: 20261222
+  patience: 25
+  amp: true
+  cache: false
+  # 严格锁定：单通道灰度超声无色相/饱和度，C-scan 正射扫查无透视畸变！
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.12
+  perspective: 0.0
+  degrees: 15.0
+  translate: 0.10
+  scale: 0.30
+  shear: 0.0
+  flipud: 0.5
+  fliplr: 0.5
+  mosaic: 0.5
+  close_mosaic: 10
+  mixup: 0.0
+  copy_paste: 0.0
+
+# 训练端轻度预处理抗扰增强（围绕 v2.5 基线做小幅模糊/锐化/水距亮度漂移，免疫探头与水温漂移）
+preprocess_perturbation:
+  enabled: true
+  prob: 0.50                # 每个训练样本触发抗扰的概率（仅训练期生效，val 绝对不扰动）
+  blur_sigma_range: [0.35, 0.85]
+  usm_amount_range: [0.15, 0.40]
+  gain_range: [0.94, 1.06]
+  bias_range: [-0.02, 0.02] # 归一化灰度域偏移（约 ±5 gray）
+
+# 固定验收阈值（严禁为刷高召回调低阈值）
+eval:
+  conf: 0.15
+  iou_match: 0.45
+  min_total_recall: 0.90
+  min_class_recall:
+    void: 0.85
+    delam: 0.90
+    white_bump: 0.90
+  max_pred_to_gt_ratio: 3.0
